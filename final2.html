@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trig Final Practice Exam 2</title>
+<meta name="description" content="Multiple-choice practice for the trig identities test: simplify, verify, sum and difference, quadrant problems, double angle and solving trig equations, each with a worked Watch me example.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+
+:root{
+  --paper:#f3f6fb; --card:#ffffff; --ink:#14213d; --muted:#5b6782; --line:#d9e0ec; --grid:#e6ecf5;
+  --force:#2f5bd3; --disp:#c98a00; --pos:#1f8a5b; --neg:#c8372d; --zero:#7a849a;
+  --ke:#e07a1f; --pe:#2f8f5b; --th:#c8372d; --soft:#eaf0fb;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1626; --card:#172035; --ink:#e7ecf7; --muted:#9aa6c2; --line:#2a3653; --grid:#1f2a43;
+    --force:#7aa0ff; --disp:#f0b93a; --pos:#4cc58c; --neg:#ff6b5e; --zero:#8f9ab3;
+    --ke:#ff9d4d; --pe:#4cc58c; --th:#ff6b5e; --soft:#1d2945;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1626; --card:#172035; --ink:#e7ecf7; --muted:#9aa6c2; --line:#2a3653; --grid:#1f2a43;
+  --force:#7aa0ff; --disp:#f0b93a; --pos:#4cc58c; --neg:#ff6b5e; --zero:#8f9ab3;
+  --ke:#ff9d4d; --pe:#4cc58c; --th:#ff6b5e; --soft:#1d2945;
+  color-scheme: dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16.5px;line-height:1.65}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+a{color:var(--force)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--force);outline-offset:2px;border-radius:6px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.top nav{max-width:1100px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+.top nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
+.hero{padding:44px 0 18px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin:0 0 10px;max-width:56ch}
+.formula-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-weight:600;font-size:15px}
+section{padding:34px 0 10px;border-top:1px solid var(--line);margin-top:26px}
+.sec-head{display:flex;gap:14px;align-items:baseline}
+.sec-num{font-weight:800;color:var(--force);font-size:15px;min-width:28px}
+h2{font-size:clamp(23px,3.4vw,31px);line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:18.5px;margin:22px 0 6px}
+.lead{color:var(--muted);max-width:68ch;margin:0 0 14px}
+.prose{max-width:70ch}
+.prose p{margin:8px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.lab{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.lab h4{margin:0 0 4px;font-size:16px}
+.lab .hint{color:var(--muted);font-size:14px;margin:0 0 10px}
+.lab svg{width:100%;height:auto;display:block;touch-action:none;user-select:none}
+.ctrl{display:grid;grid-template-columns:118px 1fr 70px;gap:10px;align-items:center;margin:6px 0;font-size:14.5px}
+.ctrl input[type=range]{width:100%;accent-color:var(--force)}
+.ctrl output{font-weight:700;text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:7px 12px;cursor:pointer;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--force)}
+.btn.on{background:var(--force);color:#fff;border-color:var(--force)}
+.readout{background:var(--soft);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:15px}
+.readout b{font-weight:800}
+.big{font-size:22px;font-weight:800}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.zero{color:var(--zero)}
+.note{border-left:4px solid var(--force);background:var(--card);padding:10px 14px;border-radius:0 12px 12px 0;margin:12px 0}
+.trap{border-left-color:var(--neg)}
+.key{border-left-color:var(--pos)}
+.note p{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:13.5px}
+.tblwrap{overflow-x:auto}
+.vocab{display:inline-block;font-size:13px;font-weight:600;color:var(--muted);background:var(--soft);border-radius:6px;padding:0 6px;margin-left:4px}
+.bars{display:flex;gap:14px;align-items:flex-end;height:150px;padding:6px 4px 0;border-bottom:2px solid var(--line)}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar i{display:block;width:70%;border-radius:8px 8px 0 0;transition:height .08s linear}
+.barlab{display:flex;gap:14px;font-size:13px;color:var(--muted);text-align:center}
+.barlab span{flex:1}
+/* quiz */
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);font-size:11.5px;display:grid;place-items:center;cursor:pointer;background:var(--paper);font-weight:700}
+.dot.cur{border-color:var(--force);border-width:2px}
+.dot.ok{background:var(--pos);color:#fff;border-color:var(--pos)}
+.dot.bad{background:var(--neg);color:#fff;border-color:var(--neg)}
+.qtext{font-weight:600;margin:14px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.opt:hover{border-color:var(--force)}
+.opt.right{border-color:var(--pos);background:color-mix(in srgb,var(--pos) 14%,var(--card))}
+.opt.wrong{border-color:var(--neg);background:color-mix(in srgb,var(--neg) 12%,var(--card))}
+.explain{margin-top:12px;display:none}
+.explain.show{display:block}
+.score{font-weight:700}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:30px 0}
+@media (max-width:800px){
+  .hero,.cols{grid-template-columns:1fr}
+  .ctrl{grid-template-columns:96px 1fr 60px}
+}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 80px}
+.head{padding:28px 0 4px}
+.head h1{font-size:clamp(28px,4.6vw,44px);line-height:1.1;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+.head p{color:var(--muted);margin:0 0 8px;max-width:78ch}
+.secnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.dots{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.dot{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:var(--paper);font-size:12px;font-weight:700;cursor:pointer;padding:0}
+.dot.cur{border-color:var(--force);border-width:2.5px}
+.dot.ok{background:var(--pos);color:#fff;border-color:var(--pos)}
+.dot.bad{background:var(--neg);color:#fff;border-color:var(--neg)}
+.gap{width:8px}
+.score{font-weight:800}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;margin-top:14px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.col{border-radius:16px;padding:16px}
+.wm{background:color-mix(in oklab,var(--pos) 9%,var(--card));border:1.5px solid color-mix(in oklab,var(--pos) 35%,var(--card))}
+.yt{border:1.5px dashed var(--line);background:var(--card)}
+.lbl{font-size:12.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+.lbl.g{color:var(--pos)}.lbl.b{color:var(--force)}
+.sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.qnum{font-weight:800;color:var(--force);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.qtag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--soft);border-radius:6px;padding:1px 8px;margin-left:6px;letter-spacing:0;text-transform:none}
+.prob{font-size:17.5px;font-weight:600;margin:8px 0 10px;line-height:1.55}
+.key{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px;line-height:1.8;font-size:15px;margin-bottom:10px}
+.key b.t{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.easy{font-size:15px;margin:0 0 10px;line-height:1.6}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.word{border:1.5px dashed var(--force);background:var(--card);color:var(--force);border-radius:999px;padding:3px 11px;font-weight:700;cursor:pointer;font-size:13.5px}
+.word.on{background:var(--force);color:#fff;border-style:solid}
+.wdef{display:none;background:var(--card);border-radius:10px;padding:8px 12px;margin-bottom:10px;line-height:1.6;font-size:14.5px}
+.wdef.show{display:block}
+.wprob{font-weight:700;font-size:16.5px;margin:12px 0 6px;padding-top:10px;border-top:1px solid color-mix(in oklab,var(--pos) 30%,var(--card))}
+.step{display:flex;gap:10px;margin:9px 0;align-items:flex-start}
+.step.hide{display:none}
+.sn{flex:0 0 24px;height:24px;border-radius:50%;background:var(--pos);color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.step>div{min-width:0;overflow-x:auto}
+.wans{font-weight:800;color:var(--pos);margin-top:6px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.btn{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:14.5px;transition:border-color .15s ease-out,transform .15s ease-out}
+.btn:hover{border-color:var(--force)}.btn:active{transform:scale(.97)}
+.btn.main{background:var(--force);color:#fff;border-color:var(--force)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.opt{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 14px;margin:8px 0;cursor:pointer;font-size:16.5px;transition:border-color .15s ease-out,background .15s ease-out}
+.opt:hover{border-color:var(--force)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.opt>span:last-child{min-width:0;overflow-x:auto}
+.opt.sel{border-color:var(--force);background:color-mix(in oklab,var(--force) 10%,var(--card))}
+.opt.sel .lt{background:var(--force);color:#fff;border-color:var(--force)}
+.opt.right{border-color:var(--pos);background:color-mix(in oklab,var(--pos) 14%,var(--card))}
+.opt.right .lt{background:var(--pos);color:#fff;border-color:var(--pos)}
+.opt.wrong{border-color:var(--neg);background:color-mix(in oklab,var(--neg) 14%,var(--card))}
+.opt.wrong .lt{background:var(--neg);color:#fff;border-color:var(--neg)}
+.opt.locked{cursor:default}
+.tip{font-size:13.5px;color:var(--muted)}
+.opt .katex{font-size:1.12em}
+.hint{display:none;border-left:4px solid var(--disp);background:var(--soft);padding:9px 13px;border-radius:0 12px 12px 0;margin-top:8px}
+.exp{border-left:4px solid var(--pos);background:var(--soft);padding:10px 14px;border-radius:0 12px 12px 0;margin-top:12px}
+.exp.bad{border-left-color:var(--neg)}
+.exp .res{font-weight:800;font-size:17px;margin:2px 0 6px}
+.how{border:none;background:none;color:var(--force);font-weight:800;cursor:pointer;padding:0 4px;font-size:13.5px;text-decoration:underline}
+.whybox{display:none;background:color-mix(in oklab,var(--force) 9%,var(--card));border-left:3px solid var(--force);border-radius:0 10px 10px 0;padding:8px 12px;margin-top:6px;font-size:15px;line-height:1.65}
+.whybox.show{display:block}
+.circ{margin:8px 0 4px;background:var(--card);border-radius:12px;padding:6px 6px 8px;border:1px solid var(--line)}
+.circ svg{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}
+.reftitle{font-weight:800;font-size:14px;margin:4px 0 0;color:var(--ink)}
+.ckey{font-size:14px;line-height:1.6;padding:2px 8px}
+.ckey b{font-weight:800}
+.navrow{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.results{display:none}
+.results.show{display:block}
+.rtab{border-collapse:collapse;width:100%;font-size:15px}
+.rtab th,.rtab td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.rtab td.r{font-weight:800}
+.foot{margin-top:28px;color:var(--muted);font-size:13.5px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.linkbtn{border:none;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:13.5px;padding:0}
+.combo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:22px;font-weight:700;margin:10px 0}
+.cn{width:86px;font-size:22px;padding:8px 10px;border:2px solid var(--force);border-radius:10px;background:var(--paper);color:var(--ink);font-weight:800;text-align:center}
+#cop{font-size:22px;padding:6px 10px;border-radius:10px;border:2px solid var(--force);background:var(--paper);color:var(--ink);font-weight:800}
+.cn[disabled],#cop[disabled]{opacity:.85;border-color:var(--line)}
+@media (prefers-reduced-motion: reduce){.btn,.opt{transition:none}}
+@media (max-width:600px){.card{padding:12px}.col{padding:12px}.circ{padding:2px 0 6px}.wrap{padding:0 12px 60px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <h1>Trig Final Practice Exam 2</h1>
+    <p>Version 2 with new numbers. 15 final-exam questions, one of every type, all in degrees (no π): simplify, verify, exact values, formula backwards, quadrant problems, double angle, solving equations and angle combos. For every question: <b>first read the Watch me example on the left</b> (press <b>Next step</b>, and <b>How?</b> on any step you do not get), <b>then answer Your turn on the right</b>.</p>
+    <p><b>You get ONE choice per question</b>, like the real test. Tap an answer, then press <b>Lock in my answer</b>. Your choices are saved on this device.</p>
+    <div class="secnav" id="secnav"></div>
+  </div>
+  <div class="card">
+    <div class="qtop"><div class="dots" id="dots"></div><span class="score" id="score"></span></div>
+    <div class="grid">
+      <div class="col wm" id="wm"></div>
+      <div class="col yt">
+        <div class="lbl b">Your turn</div>
+        <div class="qnum" id="qnum"></div>
+        <div class="prob" id="qtext"></div>
+        <div id="ref"></div>
+        <div id="opts"></div>
+        <div class="btns" id="actions"><button class="btn main" id="lock" disabled>Lock in my answer</button><button class="btn" id="hintBtn">Show a hint</button></div>
+        <div class="tip" id="locknote">Pick one answer first. After you lock it, it cannot be changed.</div>
+        <div class="hint" id="hint"></div>
+        <div id="exp"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" id="prev">&larr; Previous</button><button class="btn" id="wrongOnly">Next one I got wrong</button><button class="btn" id="next">Next &rarr;</button></div>
+  </div>
+  <div class="card results" id="results"></div>
+  <div class="foot"><button class="btn" id="showRes">My results</button><button class="linkbtn" id="reset">Teacher: clear all saved answers</button></div>
+</div>
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+const $=id=>document.getElementById(id);
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS='http://www.w3.org/2000/svg';
+function S(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function el(tag,cls,html,p){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(p)p.appendChild(e);return e;}
+function math(node){if(window.renderMathInElement)renderMathInElement(node,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],throwOnError:false});}
+const Q=[{"n": 1, "sec": "Simplify", "tag": "Simplify", "q": "Simplify \\(\\sin x\\cdot\\cot x\\)", "o": ["\\(\\sin x\\)", "\\(\\cos x\\)", "\\(\\tan x\\)", "\\(1\\)"], "a": 1, "h": "Change cot into sin and cos.", "watch": {"prob": "Simplify \\(\\sec x\\cdot\\cot x\\)", "steps": [{"t": "Change to sin and cos: \\(\\frac{1}{\\cos x}\\cdot\\frac{\\cos x}{\\sin x}\\)", "why": "sec is 1 over cos. cot is cos over sin."}, {"t": "\\(\\cos x\\) cancels: \\(\\frac{1}{\\sin x}\\)", "why": "The same thing on top and bottom makes 1."}, {"t": "\\(\\frac{1}{\\sin x}=\\csc x\\)", "why": "csc is the flip of sin."}], "ans": "\\(\\csc x\\)"}, "steps": [{"t": "\\(\\sin x\\cdot\\cot x=\\sin x\\cdot\\frac{\\cos x}{\\sin x}\\)", "why": "cot is cos over sin."}, {"t": "\\(\\sin x\\) cancels: \\(\\cos x\\)", "why": "The same thing on top and bottom makes 1."}], "circle": null, "key": "\\(\\tan x=\\frac{\\sin x}{\\cos x}\\) · \\(\\cot x=\\frac{\\cos x}{\\sin x}\\) · \\(\\sec x=\\frac{1}{\\cos x}\\) · \\(\\csc x=\\frac{1}{\\sin x}\\)<br>\\(\\sin^2x+\\cos^2x=1\\) · \\(1+\\tan^2x=\\sec^2x\\) · \\(1+\\cot^2x=\\csc^2x\\)", "easy": "Turn everything into sin and cos. Then cross out what is the same on top and bottom, or use \\(\\sin^2+\\cos^2=1\\).", "words": [{"w": "identity", "d": "a math fact that is true for EVERY angle, like \\(\\sin^2x+\\cos^2x=1\\)."}, {"w": "reciprocal", "d": "the flip of a fraction. \\(\\csc x\\) is the flip of \\(\\sin x\\): \\(\\csc x=\\frac{1}{\\sin x}\\)."}]}, {"n": 2, "sec": "Simplify", "tag": "Simplify", "q": "Simplify \\(\\sin^2x+\\sin^2x\\cot^2x\\)", "o": ["\\(\\sin^2x\\)", "\\(\\csc^2x\\)", "\\(\\cos^2x\\)", "\\(1\\)"], "a": 3, "h": "Both pieces share \\(\\sin^2x\\). Take it out first.", "watch": {"prob": "Simplify \\(\\sec^2x-\\sec^2x\\sin^2x\\)", "steps": [{"t": "Take out the shared part: \\(\\sec^2x\\,(1-\\sin^2x)\\)", "why": "Both pieces have \\(\\sec^2x\\), like \\(3a-3ab=3a(1-b)\\)."}, {"t": "\\(1-\\sin^2x=\\cos^2x\\), so \\(\\sec^2x\\cos^2x\\)", "why": "From \\(\\sin^2x+\\cos^2x=1\\)."}, {"t": "\\(\\frac{1}{\\cos^2x}\\cdot\\cos^2x=1\\)", "why": "sec is the flip of cos, so they cancel."}], "ans": "\\(1\\)"}, "steps": [{"t": "Take out \\(\\sin^2x\\): \\(\\sin^2x\\,(1+\\cot^2x)\\)", "why": "Both pieces have \\(\\sin^2x\\)."}, {"t": "\\(1+\\cot^2x=\\csc^2x\\), so \\(\\sin^2x\\csc^2x\\)", "why": "Pythagorean identity."}, {"t": "\\(\\sin^2x\\cdot\\frac{1}{\\sin^2x}=1\\)", "why": "A number times its flip is 1."}], "circle": null, "key": "\\(\\tan x=\\frac{\\sin x}{\\cos x}\\) · \\(\\cot x=\\frac{\\cos x}{\\sin x}\\) · \\(\\sec x=\\frac{1}{\\cos x}\\) · \\(\\csc x=\\frac{1}{\\sin x}\\)<br>\\(\\sin^2x+\\cos^2x=1\\) · \\(1+\\tan^2x=\\sec^2x\\) · \\(1+\\cot^2x=\\csc^2x\\)", "easy": "Turn everything into sin and cos. Then cross out what is the same on top and bottom, or use \\(\\sin^2+\\cos^2=1\\).", "words": [{"w": "identity", "d": "a math fact that is true for EVERY angle, like \\(\\sin^2x+\\cos^2x=1\\)."}, {"w": "reciprocal", "d": "the flip of a fraction. \\(\\csc x\\) is the flip of \\(\\sin x\\): \\(\\csc x=\\frac{1}{\\sin x}\\)."}]}, {"n": 3, "sec": "Verify", "tag": "Verify", "q": "Which one is a TRUE identity?", "o": ["\\(\\dfrac{\\tan x}{\\sin x}=\\sec x\\)", "\\(\\dfrac{\\sin x}{\\csc x}=1\\)", "\\(\\cot x\\tan x=\\cot^2x\\)", "\\(\\csc^2x-\\cot^2x=0\\)"], "a": 0, "h": "Simplify the left side of each choice. Change everything into sin and cos.", "watch": {"prob": "Verify \\(\\dfrac{\\cos x}{\\sec x}=\\cos^2x\\)", "steps": [{"t": "Left side in sin and cos: \\(\\frac{\\cos x}{1/\\cos x}\\)", "why": "sec is 1 over cos."}, {"t": "Divide = multiply by the flip: \\(\\cos x\\cdot\\cos x=\\cos^2x\\) ✓", "why": "Like \\(3\\div\\frac13=3\\cdot3\\)."}], "ans": "True: \\(\\frac{\\cos x}{\\sec x}=\\cos^2x\\)"}, "steps": [{"t": "\\(\\frac{\\tan x}{\\sin x}=\\frac{\\sin x}{\\cos x}\\cdot\\frac{1}{\\sin x}=\\frac{1}{\\cos x}=\\sec x\\) ✓", "why": "tan is sin over cos. Dividing by sin x cancels the sin on top."}, {"t": "The others are false: \\(\\frac{\\sin x}{\\csc x}=\\sin^2x\\), \\(\\cot x\\tan x=1\\), and \\(\\csc^2x-\\cot^2x=1\\).", "why": "\\(\\cot\\) and \\(\\tan\\) are flips, so they multiply to 1. From \\(1+\\cot^2x=\\csc^2x\\), the difference is 1, not 0."}], "circle": null, "key": "Rules: 1. Work on ONE side (the messier one). 2. Never move anything across the = sign. 3. Change to sin and cos. 4. Factor, combine fractions, or use \\(\\sin^2x+\\cos^2x=1\\).", "easy": "Verify means: show the left side can turn into the right side. Like proving 2 quarters is the same as 50 cents. You change how ONE side looks, never the other side.", "words": [{"w": "verify", "d": "show that the left side can be turned into the right side, step by step."}]}, {"n": 4, "sec": "Verify", "tag": "Verify", "q": "To verify \\(\\dfrac{\\sec^2x-1}{\\tan x}=\\tan x\\), which identity do you use first?", "o": ["\\(1-\\cos^2x=\\sin^2x\\)", "\\(\\cot x=\\dfrac{\\cos x}{\\sin x}\\)", "\\(\\sec^2x-1=\\tan^2x\\)", "\\(1+\\cot^2x=\\csc^2x\\)"], "a": 2, "h": "Look at the top: \\(\\sec^2x-1\\). Which identity has sec² in it?", "watch": {"prob": "Verify \\(\\dfrac{1-\\sin^2x}{\\cos x}=\\cos x\\)", "steps": [{"t": "Top: \\(1-\\sin^2x=\\cos^2x\\)", "why": "From \\(\\sin^2x+\\cos^2x=1\\), take \\(\\sin^2x\\) away from both sides."}, {"t": "\\(\\frac{\\cos^2x}{\\cos x}=\\cos x\\) ✓", "why": "One cos on top cancels the cos on the bottom."}], "ans": "Verified"}, "steps": [{"t": "Top: \\(\\sec^2x-1=\\tan^2x\\)", "why": "From \\(1+\\tan^2x=\\sec^2x\\), take 1 away from both sides."}, {"t": "\\(\\frac{\\tan^2x}{\\tan x}=\\tan x\\) ✓", "why": "One tan cancels."}], "circle": null, "key": "Rules: 1. Work on ONE side (the messier one). 2. Never move anything across the = sign. 3. Change to sin and cos. 4. Factor, combine fractions, or use \\(\\sin^2x+\\cos^2x=1\\).", "easy": "Verify means: show the left side can turn into the right side. Like proving 2 quarters is the same as 50 cents. You change how ONE side looks, never the other side.", "words": [{"w": "verify", "d": "show that the left side can be turned into the right side, step by step."}]}, {"n": 5, "sec": "Exact values", "tag": "Exact values", "q": "Find the exact value of \\(\\sin 75^\\circ\\).", "o": ["\\(\\dfrac{\\sqrt6-\\sqrt2}{4}\\)", "\\(\\dfrac{\\sqrt2-\\sqrt6}{4}\\)", "\\(\\dfrac{\\sqrt6+\\sqrt2}{4}\\)", "\\(-\\dfrac{\\sqrt6+\\sqrt2}{4}\\)"], "a": 2, "h": "Split 75° into two special angles.", "watch": {"prob": "Find the exact value of \\(\\sin 285^\\circ\\)", "steps": [{"t": "\\(\\sin 285^\\circ=\\sin \\left(240^\\circ+45^\\circ\\right)\\)", "why": "240 + 45 = 285."}, {"t": "\\(\\sin 240^\\circ\\cos 45^\\circ+\\cos 240^\\circ\\sin 45^\\circ\\)", "why": "Sine MIXES: sin times cos, then cos times sin. Sine KEEPS the sign, so plus stays plus."}, {"t": "\\(\\left(-\\frac{\\sqrt3}{2}\\right)\\left(\\frac{\\sqrt2}{2}\\right)+\\left(-\\frac{1}{2}\\right)\\left(\\frac{\\sqrt2}{2}\\right)\\)", "why": "Every point on the unit circle is (cos, sin): the first number is cos, the second is sin. \\(240^\\circ\\) is at \\(\\left(-\\frac{1}{2},\\ -\\frac{\\sqrt3}{2}\\right)\\) and \\(45^\\circ\\) is at \\(\\left(\\frac{\\sqrt2}{2},\\ \\frac{\\sqrt2}{2}\\right)\\). \\(240^\\circ\\) is in Quadrant III, so cos and sin are negative."}, {"t": "\\(-\\frac{\\sqrt6}{4}+\\left(-\\frac{\\sqrt2}{4}\\right)=-\\frac{\\sqrt6+\\sqrt2}{4}\\)", "why": "Multiply the tops: \\(\\sqrt a\\cdot\\sqrt b=\\sqrt{ab}\\), for example \\(\\sqrt3\\cdot\\sqrt2=\\sqrt6\\). Multiply the bottoms: 2 times 2 is 4. Plus a negative is the same as minus. Same bottom 4, so put the tops together."}], "ans": "\\(-\\frac{\\sqrt6+\\sqrt2}{4}\\)", "circle": {"rad": false, "hi": [[240, "A"], [45, "B"]], "target": [285, "285°"]}}, "steps": [{"t": "\\(\\sin 75^\\circ=\\sin \\left(45^\\circ+30^\\circ\\right)\\)", "why": "45 + 30 = 75, and both are special angles."}, {"t": "\\(\\sin 45^\\circ\\cos 30^\\circ+\\cos 45^\\circ\\sin 30^\\circ\\)", "why": "Sine MIXES: sin times cos, then cos times sin. Sine KEEPS the sign, so plus stays plus."}, {"t": "\\(\\left(\\frac{\\sqrt2}{2}\\right)\\left(\\frac{\\sqrt3}{2}\\right)+\\left(\\frac{\\sqrt2}{2}\\right)\\left(\\frac{1}{2}\\right)\\)", "why": "Every point on the unit circle is (cos, sin): the first number is cos, the second is sin. \\(45^\\circ\\) is at \\(\\left(\\frac{\\sqrt2}{2},\\ \\frac{\\sqrt2}{2}\\right)\\) and \\(30^\\circ\\) is at \\(\\left(\\frac{\\sqrt3}{2},\\ \\frac{1}{2}\\right)\\). "}, {"t": "\\(\\frac{\\sqrt6}{4}+\\frac{\\sqrt2}{4}=\\frac{\\sqrt6+\\sqrt2}{4}\\)", "why": "Multiply the tops: \\(\\sqrt a\\cdot\\sqrt b=\\sqrt{ab}\\), for example \\(\\sqrt3\\cdot\\sqrt2=\\sqrt6\\). Multiply the bottoms: 2 times 2 is 4. Same bottom 4, so put the tops together."}], "circle": {"rad": false, "hi": [[45, "A"], [30, "B"]], "target": [75, "75°"]}, "key": "<b>Sine: mix them, keep the sign.<\/b> \\(\\sin(A\\pm B)=\\sin A\\cos B\\pm\\cos A\\sin B\\)<br><b>Cosine: same with same, flip the sign.<\/b> \\(\\cos(A\\pm B)=\\cos A\\cos B\\mp\\sin A\\sin B\\)", "easy": "Split the angle into two unit-circle angles. Read each point as (cos, sin). Put the numbers into the formula. Multiply, then combine.", "words": [{"w": "exact value", "d": "the answer with square roots and fractions, like \\(\\frac{\\sqrt6+\\sqrt2}{4}\\), not a calculator decimal."}, {"w": "unit circle", "d": "a circle with radius 1. Every point on it is (cos, sin) of its angle."}, {"w": "quadrant", "d": "one of the 4 corners of the graph. I top right, II top left, III bottom left, IV bottom right."}], "ref": {"rad": false}}, {"n": 6, "sec": "Exact values", "tag": "Exact values", "q": "Find the exact value of \\(\\cos 165^\\circ\\).", "o": ["\\(-\\dfrac{\\sqrt6+\\sqrt2}{4}\\)", "\\(\\dfrac{\\sqrt6+\\sqrt2}{4}\\)", "\\(\\dfrac{\\sqrt6-\\sqrt2}{4}\\)", "\\(\\dfrac{\\sqrt2-\\sqrt6}{4}\\)"], "a": 0, "h": "165° = 135° + 30°. Careful: cos 135° is negative.", "watch": {"prob": "Find the exact value of \\(\\cos 345^\\circ\\)", "steps": [{"t": "\\(\\cos 345^\\circ=\\cos \\left(300^\\circ+45^\\circ\\right)\\)", "why": "300 + 45 = 345."}, {"t": "\\(\\cos 300^\\circ\\cos 45^\\circ-\\sin 300^\\circ\\sin 45^\\circ\\)", "why": "Cosine: SAME with SAME (cos times cos, sin times sin), and cosine FLIPS the sign, so plus becomes minus."}, {"t": "\\(\\left(\\frac{1}{2}\\right)\\left(\\frac{\\sqrt2}{2}\\right)-\\left(-\\frac{\\sqrt3}{2}\\right)\\left(\\frac{\\sqrt2}{2}\\right)\\)", "why": "Every point on the unit circle is (cos, sin): the first number is cos, the second is sin. \\(300^\\circ\\) is at \\(\\left(\\frac{1}{2},\\ -\\frac{\\sqrt3}{2}\\right)\\) and \\(45^\\circ\\) is at \\(\\left(\\frac{\\sqrt2}{2},\\ \\frac{\\sqrt2}{2}\\right)\\). \\(300^\\circ\\) is in Quadrant IV, so sin is negative."}, {"t": "\\(\\frac{\\sqrt2}{4}-\\left(-\\frac{\\sqrt6}{4}\\right)=\\frac{\\sqrt6+\\sqrt2}{4}\\)", "why": "Multiply the tops: \\(\\sqrt a\\cdot\\sqrt b=\\sqrt{ab}\\), for example \\(\\sqrt3\\cdot\\sqrt2=\\sqrt6\\). Multiply the bottoms: 2 times 2 is 4. Minus a negative becomes plus. Same bottom 4, so put the tops together."}], "ans": "\\(\\frac{\\sqrt6+\\sqrt2}{4}\\)", "circle": {"rad": false, "hi": [[300, "A"], [45, "B"]], "target": [345, "345°"]}}, "steps": [{"t": "\\(\\cos 165^\\circ=\\cos \\left(135^\\circ+30^\\circ\\right)\\)", "why": "135 + 30 = 165. Both are special angles."}, {"t": "\\(\\cos 135^\\circ\\cos 30^\\circ-\\sin 135^\\circ\\sin 30^\\circ\\)", "why": "Cosine: SAME with SAME (cos times cos, sin times sin), and cosine FLIPS the sign, so plus becomes minus."}, {"t": "\\(\\left(-\\frac{\\sqrt2}{2}\\right)\\left(\\frac{\\sqrt3}{2}\\right)-\\left(\\frac{\\sqrt2}{2}\\right)\\left(\\frac{1}{2}\\right)\\)", "why": "Every point on the unit circle is (cos, sin): the first number is cos, the second is sin. \\(135^\\circ\\) is at \\(\\left(-\\frac{\\sqrt2}{2},\\ \\frac{\\sqrt2}{2}\\right)\\) and \\(30^\\circ\\) is at \\(\\left(\\frac{\\sqrt3}{2},\\ \\frac{1}{2}\\right)\\). \\(135^\\circ\\) is in Quadrant II, so cos is negative."}, {"t": "\\(-\\frac{\\sqrt6}{4}-\\frac{\\sqrt2}{4}=-\\frac{\\sqrt6+\\sqrt2}{4}\\)", "why": "Multiply the tops: \\(\\sqrt a\\cdot\\sqrt b=\\sqrt{ab}\\), for example \\(\\sqrt3\\cdot\\sqrt2=\\sqrt6\\). Multiply the bottoms: 2 times 2 is 4. Same bottom 4, so put the tops together."}], "circle": {"rad": false, "hi": [[135, "A"], [30, "B"]], "target": [165, "165°"]}, "key": "<b>Sine: mix them, keep the sign.<\/b> \\(\\sin(A\\pm B)=\\sin A\\cos B\\pm\\cos A\\sin B\\)<br><b>Cosine: same with same, flip the sign.<\/b> \\(\\cos(A\\pm B)=\\cos A\\cos B\\mp\\sin A\\sin B\\)", "easy": "Split the angle into two unit-circle angles. Read each point as (cos, sin). Put the numbers into the formula. Multiply, then combine.", "words": [{"w": "exact value", "d": "the answer with square roots and fractions, like \\(\\frac{\\sqrt6+\\sqrt2}{4}\\), not a calculator decimal."}, {"w": "unit circle", "d": "a circle with radius 1. Every point on it is (cos, sin) of its angle."}, {"w": "quadrant", "d": "one of the 4 corners of the graph. I top right, II top left, III bottom left, IV bottom right."}], "ref": {"rad": false}}, {"n": 7, "sec": "Formula backwards", "tag": "Formula backwards", "q": "Find the exact value: \\(\\cos100^\\circ\\cos40^\\circ+\\sin100^\\circ\\sin40^\\circ\\)", "o": ["\\(\\dfrac{\\sqrt3}{2}\\)", "\\(-\\dfrac12\\)", "\\(\\dfrac{\\sqrt2}{2}\\)", "\\(\\dfrac12\\)"], "a": 3, "h": "cos cos + sin sin is the cosine formula. Cosine flips the sign.", "watch": {"prob": "Find the exact value: \\(\\cos70^\\circ\\cos20^\\circ-\\sin70^\\circ\\sin20^\\circ\\)", "steps": [{"t": "Pattern cos cos − sin sin = \\(\\cos(A+B)\\)", "why": "Cosine flips the sign: minus in the middle means ADD the angles."}, {"t": "\\(\\cos(70^\\circ+20^\\circ)=\\cos90^\\circ=0\\)", "why": "90° is the top of the circle, (0, 1). cos is the first number."}], "ans": "\\(0\\)", "circle": {"rad": false, "hi": [[90, "A"]], "target": null}}, "steps": [{"t": "Pattern cos cos + sin sin = \\(\\cos(A-B)\\)", "why": "Cosine flips the sign: plus in the middle means SUBTRACT the angles."}, {"t": "\\(\\cos(100^\\circ-40^\\circ)=\\cos60^\\circ\\)", "why": "100 − 40 = 60."}, {"t": "\\(\\cos60^\\circ=\\frac12\\)", "why": "60° is at \\(\\left(\\frac12,\\frac{\\sqrt3}{2}\\right)\\). cos is the first number."}], "circle": {"rad": false, "hi": [[60, "A"]], "target": null}, "key": "\\(\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)\\)<br>\\(\\cos A\\cos B+\\sin A\\sin B=\\cos(A-B)\\)<br>\\(\\tan(A\\pm B)=\\frac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}\\)", "easy": "See a long mix of two angles? Match it to a formula and squeeze it back into ONE angle.", "words": [{"w": "single angle", "d": "one angle, like \\(\\sin 140^\\circ\\), instead of a long mix of two angles."}, {"w": "pattern", "d": "sin cos + cos sin is the sine formula. cos cos and sin sin together is the cosine formula."}], "ref": {"rad": false}}, {"n": 8, "sec": "Formula backwards", "tag": "Formula backwards", "q": "Find the exact value: \\(\\dfrac{\\tan200^\\circ-\\tan80^\\circ}{1+\\tan200^\\circ\\tan80^\\circ}\\)", "o": ["\\(\\sqrt3\\)", "\\(-\\sqrt3\\)", "\\(\\tan280^\\circ\\)", "\\(-1\\)"], "a": 1, "h": "Minus on top, plus on the bottom: that is tan(A − B).", "watch": {"prob": "Find the exact value: \\(\\dfrac{\\tan80^\\circ-\\tan20^\\circ}{1+\\tan80^\\circ\\tan20^\\circ}\\)", "steps": [{"t": "Minus on top, plus on the bottom: \\(\\tan(A-B)\\)", "why": "The top keeps the sign, the bottom flips it."}, {"t": "\\(\\tan(80^\\circ-20^\\circ)=\\tan60^\\circ=\\sqrt3\\)", "why": "\\(\\tan60^\\circ=\\frac{\\sqrt3/2}{1/2}=\\sqrt3\\)."}], "ans": "\\(\\sqrt3\\)"}, "steps": [{"t": "Minus on top, plus on the bottom: \\(\\tan(A-B)\\)", "why": "\\(\\tan(A-B)=\\frac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\)."}, {"t": "\\(\\tan(200^\\circ-80^\\circ)=\\tan120^\\circ\\)", "why": "200 − 80 = 120. (tan 280° is what you get if you add.)"}, {"t": "\\(\\tan120^\\circ=\\frac{\\sqrt3/2}{-1/2}=-\\sqrt3\\)", "why": "120° is at \\(\\left(-\\frac12,\\frac{\\sqrt3}{2}\\right)\\). tan = sin ÷ cos."}], "circle": {"rad": false, "hi": [[120, "A"]], "target": null}, "key": "\\(\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)\\)<br>\\(\\cos A\\cos B+\\sin A\\sin B=\\cos(A-B)\\)<br>\\(\\tan(A\\pm B)=\\frac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B}\\)", "easy": "See a long mix of two angles? Match it to a formula and squeeze it back into ONE angle.", "words": [{"w": "single angle", "d": "one angle, like \\(\\sin 140^\\circ\\), instead of a long mix of two angles."}, {"w": "pattern", "d": "sin cos + cos sin is the sine formula. cos cos and sin sin together is the cosine formula."}], "ref": {"rad": false}}, {"n": 9, "sec": "Quadrant problems", "tag": "Quadrant problems", "q": "\\(\\cos A=-\\dfrac{8}{17}\\) with A in Quadrant II, and \\(\\cos B=\\dfrac{5}{13}\\) with B in Quadrant IV. Find \\(\\sin(A+B)\\).", "o": ["\\(\\dfrac{171}{221}\\)", "\\(-\\dfrac{21}{221}\\)", "\\(\\dfrac{21}{221}\\)", "\\(-\\dfrac{171}{221}\\)"], "a": 0, "h": "Find sin A (Quadrant II: positive) and sin B (Quadrant IV: negative) first.", "watch": {"prob": "\\(\\sin A=\\dfrac45\\), A in Quadrant II. \\(\\cos B=\\dfrac{12}{13}\\), B in Quadrant I. Find \\(\\cos(A-B)\\)", "steps": [{"t": "A: y = 4, r = 5, so x = 3. Quadrant II is the LEFT: \\(\\cos A=-\\frac35\\)", "why": "3-4-5 triangle. Left side means x is negative."}, {"t": "B: x = 12, r = 13, so y = 5: \\(\\sin B=\\frac{5}{13}\\)", "why": "5-12-13 triangle. Quadrant I: positive."}, {"t": "\\(\\cos A\\cos B+\\sin A\\sin B=\\left(-\\frac35\\right)\\frac{12}{13}+\\frac45\\cdot\\frac{5}{13}\\)", "why": "Cosine with a minus: same with same, and the sign flips to plus."}, {"t": "\\(-\\frac{36}{65}+\\frac{20}{65}=-\\frac{16}{65}\\)", "why": "−36 + 20 = −16."}], "ans": "\\(-\\frac{16}{65}\\)", "circle": {"rad": false, "tri": [[-3, 4, 5, "A"], [12, 5, 13, "B"]], "note": "Blue: A in Quadrant II (x = −3). Orange: B in Quadrant I."}}, "steps": [{"t": "A: x = −8, r = 17, so y = 15 (Quadrant II, y positive): \\(\\sin A=\\frac{15}{17}\\)", "why": "8-15-17 triangle: 64 + 225 = 289."}, {"t": "B: x = 5, r = 13, so y = 12. Quadrant IV, y negative: \\(\\sin B=-\\frac{12}{13}\\)", "why": "5-12-13 triangle, bottom right."}, {"t": "\\(\\sin A\\cos B+\\cos A\\sin B=\\frac{15}{17}\\cdot\\frac{5}{13}+\\left(-\\frac{8}{17}\\right)\\left(-\\frac{12}{13}\\right)\\)", "why": "Sine mixes and keeps the plus."}, {"t": "\\(\\frac{75}{221}+\\frac{96}{221}=\\frac{171}{221}\\)", "why": "Negative times negative is positive. 75 + 96 = 171."}], "circle": {"rad": false, "tri": [[-8, 15, 17, "A"], [5, -12, 13, "B"]], "note": "Blue: A (x = −8, y = 15). Orange: B (x = 5, y = −12)."}, "key": "Draw the triangle: \\(\\sin=\\frac{y}{r},\\ \\cos=\\frac{x}{r},\\ \\tan=\\frac{y}{x}\\). x is negative on the LEFT, y is negative on the BOTTOM, r is always positive. Then use the sum or difference formula.", "easy": "The quadrant tells you the SIGNS. Draw the triangle, find the missing side with \\(x^2+y^2=r^2\\), give x or y its sign, then plug in.", "words": [{"w": "reference triangle", "d": "a right triangle drawn from the point down to the x-axis. Its sides are x, y and r."}, {"w": "r", "d": "the long side (hypotenuse). It is ALWAYS positive. \\(r^2=x^2+y^2\\)."}, {"w": "acute", "d": "an angle between 0° and 90°, so everything is positive."}]}, {"n": 10, "sec": "Quadrant problems", "tag": "Quadrant problems", "q": "\\(\\cos A=-\\dfrac{15}{17}\\) and A is in Quadrant II. What is \\(\\sin A\\)?", "o": ["\\(-\\dfrac{8}{17}\\)", "\\(\\dfrac{8}{15}\\)", "\\(\\dfrac{8}{17}\\)", "\\(-\\dfrac{15}{8}\\)"], "a": 2, "h": "Quadrant II is top left: x is negative, y is positive.", "watch": {"prob": "\\(\\cos A=-\\dfrac{8}{17}\\) and A is in Quadrant III. Find \\(\\sin A\\)", "steps": [{"t": "x = −8, r = 17. \\(8^2+y^2=17^2\\), so y = 15", "why": "64 + 225 = 289."}, {"t": "Quadrant III is bottom left: y is negative, y = −15", "why": "Both x and y are negative there."}, {"t": "\\(\\sin A=\\frac{y}{r}=-\\frac{15}{17}\\)", "why": "sin is y over r."}], "ans": "\\(-\\frac{15}{17}\\)", "circle": {"rad": false, "tri": [[-8, -15, 17, "A"]], "note": "Quadrant III: x = −8, y = −15, r = 17."}}, "steps": [{"t": "x = −15, r = 17. \\(15^2+y^2=17^2\\), so y = 8", "why": "225 + 64 = 289."}, {"t": "Quadrant II: y is positive, so y = 8", "why": "Top half of the graph."}, {"t": "\\(\\sin A=\\frac{y}{r}=\\frac{8}{17}\\)", "why": "sin is y over r."}], "circle": {"rad": false, "tri": [[-15, 8, 17, "A"]], "note": "Quadrant II: x = −15, y = 8, r = 17."}, "key": "Draw the triangle: \\(\\sin=\\frac{y}{r},\\ \\cos=\\frac{x}{r},\\ \\tan=\\frac{y}{x}\\). x is negative on the LEFT, y is negative on the BOTTOM, r is always positive. Then use the sum or difference formula.", "easy": "The quadrant tells you the SIGNS. Draw the triangle, find the missing side with \\(x^2+y^2=r^2\\), give x or y its sign, then plug in.", "words": [{"w": "reference triangle", "d": "a right triangle drawn from the point down to the x-axis. Its sides are x, y and r."}, {"w": "r", "d": "the long side (hypotenuse). It is ALWAYS positive. \\(r^2=x^2+y^2\\)."}, {"w": "acute", "d": "an angle between 0° and 90°, so everything is positive."}]}, {"n": 11, "sec": "Double angle", "tag": "Double angle", "q": "\\(\\cos\\theta=-\\dfrac45\\) and \\(180^\\circ \\lt \\theta \\lt 270^\\circ\\). Find \\(\\sin2\\theta\\).", "o": ["\\(-\\dfrac{24}{25}\\)", "\\(\\dfrac{24}{25}\\)", "\\(\\dfrac{7}{25}\\)", "\\(-\\dfrac{7}{25}\\)"], "a": 1, "h": "Quadrant III: sin is negative too. Then \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\).", "watch": {"prob": "\\(\\cos\\theta=\\dfrac{5}{13}\\), \\(270^\\circ \\lt \\theta \\lt 360^\\circ\\). Find \\(\\sin2\\theta\\)", "steps": [{"t": "Quadrant IV: x = 5, r = 13, y = −12, so \\(\\sin\\theta=-\\frac{12}{13}\\)", "why": "Bottom right: y is negative."}, {"t": "\\(\\sin2\\theta=2\\cdot\\left(-\\frac{12}{13}\\right)\\cdot\\frac{5}{13}=-\\frac{120}{169}\\)", "why": "Double angle formula for sine."}], "ans": "\\(-\\frac{120}{169}\\)"}, "steps": [{"t": "Quadrant III: x = −4, r = 5, y = −3, so \\(\\sin\\theta=-\\frac35\\)", "why": "3-4-5 triangle, bottom left: both negative."}, {"t": "\\(\\sin2\\theta=2\\cdot\\left(-\\frac35\\right)\\cdot\\left(-\\frac45\\right)=\\frac{24}{25}\\)", "why": "Two negatives make a positive."}], "circle": null, "key": "\\(\\sin2\\theta=2\\sin\\theta\\cos\\theta\\)<br>\\(\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta=1-2\\sin^2\\theta=2\\cos^2\\theta-1\\)", "easy": "Find \\(\\sin\\theta\\) and \\(\\cos\\theta\\) with a triangle (watch the quadrant signs), then use the double angle formula.", "words": [{"w": "double angle", "d": "\\(2\\theta\\) means the angle is doubled. You still only need \\(\\sin\\theta\\) and \\(\\cos\\theta\\)."}]}, {"n": 12, "sec": "Solve equations", "tag": "Solve equations", "q": "Solve for \\(0^\\circ\\le\\theta \\lt 360^\\circ\\): \\(2\\sin\\theta+1=0\\)", "o": ["\\(30^\\circ,\\ 150^\\circ\\)", "\\(150^\\circ,\\ 210^\\circ\\)", "\\(240^\\circ,\\ 300^\\circ\\)", "\\(210^\\circ,\\ 330^\\circ\\)"], "a": 3, "h": "Get sin θ alone first. Then: where is the y of the point negative?", "watch": {"prob": "Solve for \\(0^\\circ\\le\\theta \\lt 360^\\circ\\): \\(2\\sin\\theta-\\sqrt2=0\\)", "steps": [{"t": "\\(\\sin\\theta=\\frac{\\sqrt2}{2}\\)", "why": "Add \\(\\sqrt2\\), then divide by 2."}, {"t": "sin is the y. Positive y is the TOP half: \\(45^\\circ,\\ 135^\\circ\\)", "why": "Reference angle 45°. Quadrant I: 45. Quadrant II: 180 − 45 = 135."}], "ans": "\\(45^\\circ,\\ 135^\\circ\\)", "circle": {"rad": false, "sols": [45, 135], "lines": [{"d": "h", "k": 0.7071067811865476, "t": "sin = √2/2"}]}}, "steps": [{"t": "\\(\\sin\\theta=-\\frac12\\)", "why": "Subtract 1, divide by 2."}, {"t": "sin is the y. Negative y is the BOTTOM half: \\(210^\\circ,\\ 330^\\circ\\)", "why": "Reference angle 30° (sin 30° = 1/2). Quadrant III: 180 + 30 = 210. Quadrant IV: 360 − 30 = 330."}], "circle": {"rad": false, "sols": [210, 330], "lines": [{"d": "h", "k": -0.5, "t": "sin = −1/2"}]}, "key": "Treat \\(\\sin x\\) like one number. Get it alone (or factor), then find EVERY angle on the circle in the range. Never divide by \\(\\cos x\\) or \\(\\sin x\\): you would lose answers.", "easy": "Get sin (or cos, or tan) alone. Then ask the circle: where is sin equal to this number? Usually there are 2 places in one turn.", "words": [{"w": "solve", "d": "find EVERY angle in the range that makes the equation true."}], "ref": {"rad": false}}, {"n": 13, "sec": "Solve equations", "tag": "Solve equations", "q": "Solve for \\(0^\\circ\\le\\theta \\lt 360^\\circ\\): \\(2\\cos^2\\theta-\\cos\\theta=0\\)", "o": ["\\(60^\\circ,\\ 300^\\circ\\)", "\\(60^\\circ,\\ 90^\\circ,\\ 270^\\circ,\\ 300^\\circ\\)", "\\(90^\\circ,\\ 270^\\circ\\)", "\\(30^\\circ,\\ 90^\\circ,\\ 270^\\circ,\\ 330^\\circ\\)"], "a": 1, "h": "Factor out cos θ. Never divide by cos θ.", "watch": {"prob": "Solve for \\(0^\\circ\\le\\theta \\lt 360^\\circ\\): \\(\\cos^2\\theta+\\cos\\theta=0\\)", "steps": [{"t": "Factor: \\(\\cos\\theta\\,(\\cos\\theta+1)=0\\)", "why": "Both pieces have cos θ."}, {"t": "\\(\\cos\\theta=0\\): \\(90^\\circ,\\ 270^\\circ\\). \\(\\cos\\theta=-1\\): \\(180^\\circ\\)", "why": "x = 0 at the top and bottom. x = −1 at the far left."}], "ans": "\\(90^\\circ,\\ 180^\\circ,\\ 270^\\circ\\)", "circle": {"rad": false, "sols": [90, 180, 270]}}, "steps": [{"t": "Factor: \\(\\cos\\theta\\,(2\\cos\\theta-1)=0\\)", "why": "Both pieces have cos θ."}, {"t": "\\(\\cos\\theta=0\\): \\(90^\\circ,\\ 270^\\circ\\)", "why": "x = 0 at the top and the bottom."}, {"t": "\\(\\cos\\theta=\\frac12\\): \\(60^\\circ,\\ 300^\\circ\\)", "why": "Right half, reference angle 60°."}, {"t": "All 4: \\(60^\\circ,\\ 90^\\circ,\\ 270^\\circ,\\ 300^\\circ\\)", "why": "If you divided by cos θ you would lose 90° and 270°."}], "circle": {"rad": false, "sols": [60, 90, 270, 300], "lines": [{"d": "v", "k": 0.5, "t": "cos = 1/2"}]}, "key": "Treat \\(\\sin x\\) like one number. Get it alone (or factor), then find EVERY angle on the circle in the range. Never divide by \\(\\cos x\\) or \\(\\sin x\\): you would lose answers.", "easy": "Get sin (or cos, or tan) alone. Then ask the circle: where is sin equal to this number? Usually there are 2 places in one turn.", "words": [{"w": "solve", "d": "find EVERY angle in the range that makes the equation true."}], "ref": {"rad": false}}, {"n": 14, "sec": "Angle combos", "tag": "Angle combos", "q": "Which two special angles make \\(285^\\circ\\)?", "o": ["\\(315^\\circ+30^\\circ\\)", "\\(255^\\circ+30^\\circ\\)", "\\(315^\\circ-45^\\circ\\)", "\\(315^\\circ-30^\\circ\\)"], "a": 3, "h": "Start with 30: add it and subtract it. Is the answer a special angle?", "watch": {"prob": "Which two special angles make \\(105^\\circ\\)?", "steps": [{"t": "Write the special angles: 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330", "why": "Special angles are the ones on the unit circle with exact (cos, sin) numbers: the 30-family and the 45-family."}, {"t": "Start with the smallest special angle. Add it AND subtract it: 105 − 30 = 75 ✗ not special; 105 + 30 = 135 ✓ special!", "why": "Take one special angle at a time, starting with 30. Do minus, then plus. The moment the answer is a special angle, stop: you found the pair."}, {"t": "So \\(105^\\circ=135^\\circ-30^\\circ\\)", "why": "We added 30 to land on the special angle 135. To come back to 105, do the opposite: 135 − 30. Both angles are special, so it works."}], "ans": "\\(105^\\circ=135^\\circ-30^\\circ\\)", "circle": {"rad": false, "hi": [[135, "A"], [30, "B"]], "target": [105, "105°"]}}, "steps": [{"t": "Write the special angles: 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330", "why": "Special angles are the ones on the unit circle with exact (cos, sin) numbers: the 30-family and the 45-family."}, {"t": "Start with the smallest special angle. Add it AND subtract it: 285 − 30 = 255 ✗ not special; 285 + 30 = 315 ✓ special!", "why": "Take one special angle at a time, starting with 30. Do minus, then plus. The moment the answer is a special angle, stop: you found the pair."}, {"t": "So \\(285^\\circ=315^\\circ-30^\\circ\\)", "why": "We added 30 to land on the special angle 315. To come back to 285, do the opposite: 315 − 30. Both angles are special, so it works."}], "circle": {"rad": false, "hi": [[315, "A"], [30, "B"]], "target": [285, "285°"]}, "key": "<b>Special angles:<\/b> 30°, 45°, 60°, 90°, 120°, 135°, 150°, 180°, 210°, 225°, 240°, 270°, 300°, 315°, 330°.<br><b>Method:<\/b> take each special angle (start with 30), ADD it and SUBTRACT it. When the answer is a special angle, stop. Then write the angle back: if you added, subtract it back; if you subtracted, add it back.", "easy": "Two special angles that add or subtract to your angle. Example: 105 + 30 = 135, and 135 is special, so 105° = 135° − 30°.", "words": [{"w": "special angle", "d": "an angle on the unit circle with exact numbers: 30°, 45°, 60°, 90° and their partners in every quadrant (120°, 135°, 150°, 210°, ...)."}, {"w": "combination", "d": "two special angles joined with + or −, like 135° − 30°."}], "ref": {"rad": false}}, {"n": 15, "sec": "Combos: fill in", "tag": "Combos: fill in", "type": "combo", "target": 165, "tshow": "\\(165^\\circ\\)", "sample": "135° + 30°", "q": "Fill in the blanks: write \\(165^\\circ\\) as two special angles.", "o": [], "a": -1, "h": "Start with 30: subtract it and add it. Is the answer a special angle? If not, try 45, then 60.", "watch": {"prob": "Write \\(345^\\circ\\) as two special angles", "steps": [{"t": "Write the special angles: 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330", "why": "Special angles are the ones on the unit circle with exact (cos, sin) numbers: the 30-family and the 45-family."}, {"t": "Start with the smallest special angle. Add it AND subtract it: 345 − 30 = 315 ✓ special!", "why": "Take one special angle at a time, starting with 30. Do minus, then plus. The moment the answer is a special angle, stop: you found the pair."}, {"t": "So \\(345^\\circ=315^\\circ+30^\\circ\\)", "why": "We took away 30 to land on the special angle 315. To come back to 345, do the opposite: 315 + 30. Both angles are special, so it works."}], "ans": "\\(345^\\circ=315^\\circ+30^\\circ\\)", "circle": {"rad": false, "hi": [[315, "A"], [30, "B"]], "target": [345, "345°"]}}, "steps": [{"t": "Write the special angles: 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330", "why": "Special angles are the ones on the unit circle with exact (cos, sin) numbers: the 30-family and the 45-family."}, {"t": "Start with the smallest special angle. Add it AND subtract it: 165 − 30 = 135 ✓ special!", "why": "Take one special angle at a time, starting with 30. Do minus, then plus. The moment the answer is a special angle, stop: you found the pair."}, {"t": "So \\(165^\\circ=135^\\circ+30^\\circ\\)", "why": "We took away 30 to land on the special angle 135. To come back to 165, do the opposite: 135 + 30. Both angles are special, so it works."}], "circle": {"rad": false, "hi": [[135, "A"], [30, "B"]], "target": [165, "165°"]}, "key": "<b>Special angles:<\/b> 30°, 45°, 60°, 90°, 120°, 135°, 150°, 180°, 210°, 225°, 240°, 270°, 300°, 315°, 330°.<br><b>Method:<\/b> take each special angle (start with 30), ADD it and SUBTRACT it. When the answer is a special angle, stop. Then write the angle back: if you added, subtract it back; if you subtracted, add it back.", "easy": "Now YOU write the pair. Type the first special angle, pick + or −, type the second special angle. Any correct pair counts.", "words": [{"w": "special angle", "d": "an angle on the unit circle with exact numbers: 30°, 45°, 60°, 90° and their partners in every quadrant (120°, 135°, 150°, 210°, ...)."}, {"w": "combination", "d": "two special angles joined with + or −, like 135° − 30°."}], "ref": {"rad": false}}];
+const SPEC=[30,45,60,90,120,135,150,180,210,225,240,270,300,315,330];
+function tot(v){return v.op==='+'?(+v.x)+(+v.y):(+v.x)-(+v.y);}
+function isOk(q,v){if(v==null)return null;if(q.type==='combo')return SPEC.includes(+v.x)&&SPEC.includes(+v.y)&&tot(v)===q.target;return v===q.a;}
+function showAns(q,v){if(v==null)return 'not yet';if(q.type==='combo')return v.x+'° '+(v.op==='+'?'+':'−')+' '+v.y+'°';return 'ABCD'[v];}
+function corrText(q){return q.type==='combo'?q.sample:'ABCD'[q.a];}
+function whyWrong(q,v){const bad=[v.x,v.y].filter(n=>!SPEC.includes(+n));const m=[];if(bad.length)m.push(bad.join(' and ')+(bad.length>1?' are not special angles':' is not a special angle'));if(tot(v)!==q.target)m.push(v.x+(v.op==='+'?' + ':' − ')+v.y+' = '+tot(v)+', not '+q.target);return m.join('. ');}
+const RADL={0:'0',30:'π/6',45:'π/4',60:'π/3',90:'π/2',120:'2π/3',135:'3π/4',150:'5π/6',180:'π',210:'7π/6',225:'5π/4',240:'4π/3',270:'3π/2',300:'5π/3',315:'7π/4',330:'11π/6'};
+const CO={0:['1','0'],30:['√3/2','1/2'],45:['√2/2','√2/2'],60:['1/2','√3/2'],90:['0','1'],120:['−1/2','√3/2'],135:['−√2/2','√2/2'],150:['−√3/2','1/2'],180:['−1','0'],210:['−√3/2','−1/2'],225:['−√2/2','−√2/2'],240:['−1/2','−√3/2'],270:['0','−1'],300:['1/2','−√3/2'],315:['√2/2','−√2/2'],330:['√3/2','−1/2']};
+const COL={A:'--force',B:'--ke',T:'--neg',S:'--pos'};
+function spread(a,gap){const idx=a.map((v,i)=>i).sort((i,j)=>a[i]-a[j]);const s=idx.map(i=>a[i]);for(let it=0;it<40;it++){let mv=false;for(let j=1;j<s.length;j++){if(s[j]-s[j-1]<gap){const p=(gap-(s[j]-s[j-1]))/2;s[j]+=p;s[j-1]-=p;mv=true;}}if(!mv)break;}const out=[];idx.forEach((i,k)=>out[i]=s[k]);return out;}
+function circ(box,C){
+  if(!C.tri){return fullCirc(box,C);}
+  const W=380,H=300,cx=190,cy=150,r=100,R=d=>d*Math.PI/180;
+  const P=(d,k=1)=>[cx+k*r*Math.cos(R(d)),cy-k*r*Math.sin(R(d))];
+  const wrap=el('div','circ','',box);const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'triangle on the unit circle'},wrap);
+  const ink=css('--ink'),mut=css('--muted'),line=css('--line');
+  S('line',{x1:cx-r-22,y1:cy,x2:cx+r+22,y2:cy,stroke:mut,'stroke-width':1.2},s);S('line',{x1:cx,y1:cy-r-22,x2:cx,y2:cy+r+22,stroke:mut,'stroke-width':1.2},s);
+  S('circle',{cx,cy,r,fill:'none',stroke:ink,'stroke-width':2},s);
+  [['I',1,-1],['II',-1,-1],['III',-1,1],['IV',1,1]].forEach(([t,dx,dy])=>{const e=S('text',{x:cx+dx*r*.5,y:cy+dy*r*.5+4,'font-size':12,'font-weight':700,fill:line,'text-anchor':'middle'},s);e.textContent=t;});
+  const halo={stroke:css('--card'),'stroke-width':4,'paint-order':'stroke'};
+  C.tri.forEach(([x,y,rr,k])=>{const c=css(COL[k]);const px=cx+x/rr*r,py=cy-y/rr*r;S('polygon',{points:`${cx},${cy} ${px},${cy} ${px},${py}`,fill:c,'fill-opacity':.16,stroke:c,'stroke-width':2.4},s);S('circle',{cx:px,cy:py,r:4.5,fill:c},s);
+    const t1=S('text',{x:(cx+px)/2,y:cy+(y>0?16:-8),'font-size':13,'font-weight':800,fill:c,'text-anchor':'middle',...halo},s);t1.textContent='x = '+(x<0?'−':'')+Math.abs(x);
+    const t2=S('text',{x:px+(x>0?7:-7),y:(cy+py)/2+4,'font-size':13,'font-weight':800,fill:c,'text-anchor':x>0?'start':'end',...halo},s);t2.textContent='y = '+(y<0?'−':'')+Math.abs(y);
+    const hx=cx+x/rr*r*1.2,hy=cy-y/rr*r*1.2+(y>0?-2:10);const t3=S('text',{x:hx,y:hy,'font-size':13,'font-weight':800,fill:c,'text-anchor':x>0?'start':'end',...halo},s);t3.textContent='r = '+rr;});
+  const k=el('div','ckey',C.note||'',wrap);
+}
+function fullCirc(box,C){
+  const wrap=el('div','circ','',box);
+  let rad=!!C.rad;
+  const draw=()=>{
+    wrap.innerHTML='';
+    const nar=matchMedia('(max-width:600px)').matches;const W=nar?380:460,H=nar?300:330,cx=W/2,cy=H/2,r=nar?100:122,R=d=>d*Math.PI/180;const fi=nar?14.5:13.5,fo=nar?14:13;
+    const P=(d,k=1)=>[cx+k*r*Math.cos(R(d)),cy-k*r*Math.sin(R(d))];
+    const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'unit circle with every special angle and its (cos, sin) point'},wrap);
+    const ink=css('--ink'),mut=css('--muted'),line=css('--line'),card=css('--card');
+    const halo={stroke:card,'stroke-width':4,'paint-order':'stroke'};
+    S('line',{x1:cx-r-8,y1:cy,x2:cx+r+8,y2:cy,stroke:mut,'stroke-width':1.2},s);S('line',{x1:cx,y1:cy-r-8,x2:cx,y2:cy+r+8,stroke:mut,'stroke-width':1.2},s);
+    S('circle',{cx,cy,r,fill:'none',stroke:ink,'stroke-width':2},s);
+    [['I','(+, +)',1,-1],['II','(−, +)',-1,-1],['III','(−, −)',-1,1],['IV','(+, −)',1,1]].forEach(([t,sg,dx,dy])=>{const x=cx+dx*r*.3,y=cy+dy*r*.3;const a=S('text',{x,y:y-2,'font-size':13,'font-weight':800,fill:line,'text-anchor':'middle'},s);a.textContent=t;const b=S('text',{x,y:y+12,'font-size':11,'font-weight':700,fill:line,'text-anchor':'middle'},s);b.textContent=sg;});
+    (C.lines||[]).forEach(L=>{const c=css('--disp');if(L.d==='h'){const y=cy-L.k*r;S('line',{x1:cx-r-6,y1:y,x2:cx+r+6,y2:y,stroke:c,'stroke-width':2,'stroke-dasharray':'6 4'},s);}else{const x=cx+L.k*r;S('line',{x1:x,y1:cy-r-6,x2:x,y2:cy+r+6,stroke:c,'stroke-width':2,'stroke-dasharray':'6 4'},s);}});
+    const mark={};(C.hi||[]).forEach(([d,k])=>mark[d]=css(COL[k]));(C.sols||[]).forEach(d=>mark[d]=css('--pos'));
+    if(C.target){const [d,t]=C.target;const [x,y]=P(d);S('line',{x1:cx,y1:cy,x2:x,y2:y,stroke:css('--neg'),'stroke-width':2.5,'stroke-dasharray':'5 4'},s);S('circle',{cx:x,cy:y,r:5.5,fill:css('--neg')},s);
+      if(t){const [lx,ly]=P(d,.52);const e=S('text',{x:lx,y:ly+5,'font-size':14,'font-weight':800,fill:css('--neg'),'text-anchor':'middle',...halo},s);e.textContent=t;}}
+    (C.hi||[]).forEach(([d,k])=>{const c=css(COL[k]);const [x,y]=P(d);S('line',{x1:cx,y1:cy,x2:x,y2:y,stroke:c,'stroke-width':2.5},s);});
+    Object.keys(CO).forEach(ds=>{const d=+ds;const [x,y]=P(d);const c=mark[d];
+      if(c){S('circle',{cx:x,cy:y,r:11,fill:'none',stroke:c,'stroke-width':2.8},s);S('circle',{cx:x,cy:y,r:4.5,fill:c},s);}else S('circle',{cx:x,cy:y,r:3.6,fill:mut},s);
+      const [ix,iy]=P(d,.78);const a=S('text',{x:ix,y:iy+5,'font-size':c?fi+1.5:fi,'font-weight':c?800:700,fill:c||css('--force'),'text-anchor':'middle',...halo},s);a.textContent=rad?RADL[d]:d+'°';
+      const cs=Math.cos(R(d));const [ox,oy]=P(d,1.1);const b=S('text',{x:ox,y:oy+5,'font-size':c?fo+1:fo,'font-weight':c?800:500,fill:c||ink,'text-anchor':cs>.2?'start':cs<-.2?'end':'middle',...halo},s);b.textContent='('+CO[d][0]+', '+CO[d][1]+')';});
+    const rows=[];
+    if(C.hi&&C.hi.length){const two=C.hi.length>1;rows.push('<span class="tip">Circled point = (cos, sin). First number is cos, second is sin.</span>');C.hi.forEach(([d,kk])=>{const xy=CO[d];rows.push(`<span style="color:var(${COL[kk]})"><b>${two?kk+' = ':''}${rad?RADL[d]:d+'°'}</b> → (${xy[0]}, ${xy[1]})</span>`);});}
+    if(C.target&&C.target[1])rows.push(`<span style="color:var(--neg)"><b>want ${C.target[1]}</b> (dashed line)</span>`);
+    (C.lines||[]).forEach(L=>rows.push(`<span style="color:var(--disp)"><b>Dashed line:</b> ${L.t}</span>`));
+    if(C.sols)rows.push(`<span style="color:var(--pos)"><b>Answers on the circle:</b> ${C.sols.map(d=>rad?RADL[d]:d+'°').join(', ')}</span>`);
+    if(C.ref)rows.push('<span class="tip">Every point is <b>(cos, sin)</b>: first number is cos, second is sin. Signs in each quadrant are in grey.</span>');
+    if(C.note)rows.push(C.note);
+    const k=el('div','ckey',rows.join('<br>'),wrap);
+    
+  };
+  draw();
+}
+function stepHTML(t,i,hide){return `<div class="step${hide?' hide':''}"><span class="sn">${i+1}</span><div>${t.t}${t.why?' <button class="how">How?</button><div class="whybox">'+t.why+'</div>':''}</div></div>`;}
+function wireHow(root){root.querySelectorAll('.how').forEach(b=>{b.onclick=e=>{e.stopPropagation();const w=b.nextElementSibling;w.classList.toggle('show');b.textContent=w.classList.contains('show')?'Hide':'How?';};});}
+const KEY='trig-final-practice-v2';let st={cur:0,ans:{}};
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&typeof x.cur==='number'&&x.ans)st=x;}catch(e){}
+if(!(st.cur>=0&&st.cur<Q.length))st.cur=0;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
+let pick=null,hintOn=false,last=-1,refFor=-1;
+const secs=[...new Set(Q.map(q=>q.sec))];
+secs.forEach(sc=>{const b=el('button','btn',sc,$('secnav'));b.onclick=()=>{st.cur=Q.findIndex(q=>q.sec===sc);save();render();};});
+function watch(q){const W=q.watch,box=$('wm');box.innerHTML='';
+  el('div','lbl g','Watch me',box);el('div','sub','A similar problem, solved step by step. Read this first.',box);
+  const k=el('div','key','<b class="t">Formula to remember</b>'+q.key,box);
+  el('div','easy','<b>The easy way:</b> '+q.easy,box);
+  if(q.words&&q.words.length){const ws=el('div','words','',box);const def=el('div','wdef','',box);q.words.forEach(w=>{const b=el('button','word',w.w,ws);b.onclick=()=>{const on=b.classList.contains('on');ws.querySelectorAll('.word').forEach(x=>x.classList.remove('on'));if(on){def.classList.remove('show');return;}b.classList.add('on');def.innerHTML='<b>'+w.w+':</b> '+w.d;def.classList.add('show');math(def);};});}
+  el('div','wprob',W.prob,box);
+  if(W.circle)circ(box,W.circle);
+  const sw=el('div','','',box);sw.innerHTML=W.steps.map((t,i)=>stepHTML(t,i,i>0)).join('');
+  const an=el('div','wans','Answer: '+W.ans,box);an.style.display='none';
+  const bb=el('div','btns','',box);const nb=el('button','btn main','Next step',bb),ab=el('button','btn','Show all steps',bb);
+  let n=1;const rows=[...sw.querySelectorAll('.step')];const up=()=>{rows.forEach((r,i)=>r.classList.toggle('hide',i>=n));an.style.display=n>=rows.length?'':'none';nb.style.display=ab.style.display=n>=rows.length?'none':'';};
+  nb.onclick=()=>{n++;up();};ab.onclick=()=>{n=rows.length;up();};up();math(box);wireHow(box);}
+function render(){const q=Q[st.cur],i=st.cur,v=st.ans[i];const done=v!=null;
+  const d=$('dots');d.innerHTML='';Q.forEach((qq,j)=>{if(j>0&&qq.sec!==Q[j-1].sec)el('span','gap','',d);const a=st.ans[j];const b=el('button','dot'+(j===i?' cur':'')+(a!=null?(isOk(qq,a)?' ok':' bad'):''),String(qq.n),d);b.title=qq.n+'. '+qq.sec;b.setAttribute('aria-label','Question '+qq.n);b.onclick=()=>{st.cur=j;save();render();};});
+  const answered=Object.keys(st.ans).length,right=Q.filter((qq,j)=>isOk(qq,st.ans[j])===true).length;$('score').textContent=`${right} right out of ${answered} answered (${Q.length} questions)`;
+  if(i!==last){last=i;pick=null;hintOn=false;watch(q);}
+  $('qnum').innerHTML=`Question ${q.n} of ${Q.length}<span class="qtag">${q.sec}</span>`;
+  const qt=$('qtext');qt.innerHTML=q.q;math(qt);if(i!==refFor){refFor=i;const rf=$('ref');rf.innerHTML='';if(q.ref){const h=el('div','reftitle','The unit circle: find your special angles and their (cos, sin) here',rf);circ(rf,{ref:true,rad:q.ref.rad});}}
+  const O=$('opts');O.innerHTML='';if(q.type==='combo'){const box=el('div','combo','',O);const cur=done?v:pick;box.innerHTML=`<span class="ct">${q.tshow} =</span><input class="cn" id="cx" inputmode="numeric" placeholder="?" aria-label="first special angle" ${done?'disabled':''} value="${cur?cur.x:''}"><span>°</span><select id="cop" aria-label="plus or minus" ${done?'disabled':''}><option value="+">+</option><option value="-">−</option></select><input class="cn" id="cy" inputmode="numeric" placeholder="?" aria-label="second special angle" ${done?'disabled':''} value="${cur?cur.y:''}"><span>°</span>`;math(box);const cop=$('cop');cop.value=cur?cur.op:'-';if(!done){const upd=()=>{const x=$('cx').value.trim(),y=$('cy').value.trim();pick=(x!==''&&y!==''&&!isNaN(+x)&&!isNaN(+y))?{x:+x,op:cop.value,y:+y}:null;$('lock').disabled=pick==null;$('locknote').textContent=pick==null?'Type both angles and pick + or −. After you lock it, it cannot be changed.':'Your answer: '+showAns(q,pick)+'. Press Lock in my answer when you are sure.';};['cx','cy'].forEach(id=>$(id).addEventListener('input',upd));cop.addEventListener('change',upd);}}else{q.o.forEach((t,j)=>{const cls=done?(j===q.a?' right':j===v?' wrong':'')+' locked':(pick===j?' sel':'');const b=el('button','opt'+cls,`<span class="lt">${'ABCD'[j]}</span><span>${t}</span>`,O);b.setAttribute('aria-pressed',pick===j||v===j?'true':'false');b.onclick=()=>{if(st.ans[i]!=null)return;pick=j;render();};});math(O);}
+  $('actions').style.display=done?'none':'';$('locknote').style.display=done?'none':'';$('lock').disabled=pick==null;
+  $('locknote').textContent=pick==null?(q.type==='combo'?'Type both angles and pick + or −. After you lock it, it cannot be changed.':'Pick one answer first. After you lock it, it cannot be changed.'):(q.type==='combo'?'Your answer: '+showAns(q,pick):'You picked '+'ABCD'[pick])+'. Press Lock in my answer when you are sure.';
+  const h=$('hint');h.innerHTML='<b>Hint.</b> '+q.h;math(h);h.style.display=hintOn&&!done?'block':'none';$('hintBtn').textContent=hintOn?'Hide the hint':'Show a hint';
+  const ex=$('exp');ex.innerHTML='';if(done){const ok=isOk(q,v);const box=el('div','exp'+(ok?'':' bad'),'',ex);el('div','res',q.type==='combo'?(ok?'Correct! '+showAns(q,v)+' = '+q.target+'°, and both angles are special.':'Not quite: '+whyWrong(q,v)+'. One right answer is '+q.sample+'.'):(ok?'Correct! You picked '+'ABCD'[v]+'.':'Not quite. You picked '+'ABCD'[v]+', the answer is '+'ABCD'[q.a]+'.'),box);el('div','tip','Here is how to solve YOUR question. Press How? on any step.',box);
+    if(q.circle)circ(box,q.circle);const sw=el('div','',q.steps.map((t,k)=>stepHTML(t,k,false)).join(''),box);math(box);wireHow(box);}
+  if(!$('results').classList.contains('show'))return;results();}
+function results(){const R=$('results');R.innerHTML='';const right=Q.filter((q,j)=>isOk(q,st.ans[j])===true).length,answered=Object.keys(st.ans).length;
+  el('h2','',`My results: ${right} right out of ${answered} answered`,R).style.cssText='margin:0 0 10px;font-size:22px';
+  const bb=el('div','btns','',R);const cp=el('button','btn','Copy my results',bb);
+  const t=el('table','rtab','<tr><th>#</th><th>Topic</th><th>My answer</th><th>Correct</th><th></th></tr>',R);
+  Q.forEach((q,j)=>{const a=st.ans[j];const tr=el('tr','',`<td>${q.n}</td><td>${q.sec}</td><td>${showAns(q,a)}</td><td>${a!=null?corrText(q):''}</td><td class="r" style="color:var(${a==null?'--muted':isOk(q,a)?'--pos':'--neg'})">${a==null?'':isOk(q,a)?'right':'wrong'}</td>`,t);tr.style.cursor='pointer';tr.onclick=()=>{st.cur=j;save();render();window.scrollTo({top:0});};});
+  cp.onclick=()=>{const wrong=Q.filter((q,j)=>isOk(q,st.ans[j])===false).map(q=>q.n),skip=Q.filter((q,j)=>st.ans[j]==null).map(q=>q.n);const txt=`Trig test practice: ${right} right out of ${answered} answered. Wrong: ${wrong.join(', ')||'none'}. Not answered: ${skip.join(', ')||'none'}. Choices: `+Q.map((q,j)=>q.n+(st.ans[j]!=null?'='+showAns(q,st.ans[j]).replace(/ /g,''):'-')).join(' ');const done=()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy my results',1500);};try{navigator.clipboard.writeText(txt).then(done,()=>{prompt('Copy this:',txt);});}catch(e){prompt('Copy this:',txt);}};}
+$('lock').onclick=()=>{if(pick==null||st.ans[st.cur]!=null)return;st.ans[st.cur]=pick;st.t=st.t||{};st.t[st.cur]=Date.now();pick=null;save();render();};
+$('hintBtn').onclick=()=>{hintOn=!hintOn;render();};
+const go=k=>{st.cur=(st.cur+k+Q.length)%Q.length;save();render();window.scrollTo({top:$('dots').getBoundingClientRect().top+scrollY-20});};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('wrongOnly').onclick=()=>{for(let k=1;k<=Q.length;k++){const j=(st.cur+k)%Q.length;if(isOk(Q[j],st.ans[j])===false){st.cur=j;save();render();return;}}alert('No wrong answers right now.');};
+$('showRes').onclick=()=>{const R=$('results');R.classList.toggle('show');$('showRes').textContent=R.classList.contains('show')?'Hide my results':'My results';if(R.classList.contains('show')){results();R.scrollIntoView({behavior:'smooth'});}};
+$('reset').onclick=()=>{const t=prompt('This clears every saved answer on this device. Type RESET to continue.');if(t==='RESET'){st={cur:0,ans:{}};save();last=-1;refFor=-1;render();}};
+render();
+});
+</script>
+</body>
+</html>

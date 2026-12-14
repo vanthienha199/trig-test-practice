@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Final Review 2: Trig Functions, Graphs, Identities</title>
+<meta name="description" content="Final exam review from the teacher's packet: AKS 2 trig functions and graphs, AKS 3 identities. One locked choice per question, a story, a lab and a Watch me example on every card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+
+:root{
+  --paper:#f3f6fb; --card:#ffffff; --ink:#14213d; --muted:#5b6782; --line:#d9e0ec; --grid:#e6ecf5;
+  --force:#2f5bd3; --disp:#c98a00; --pos:#1f8a5b; --neg:#c8372d; --zero:#7a849a;
+  --ke:#e07a1f; --pe:#2f8f5b; --th:#c8372d; --soft:#eaf0fb;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1626; --card:#172035; --ink:#e7ecf7; --muted:#9aa6c2; --line:#2a3653; --grid:#1f2a43;
+    --force:#7aa0ff; --disp:#f0b93a; --pos:#4cc58c; --neg:#ff6b5e; --zero:#8f9ab3;
+    --ke:#ff9d4d; --pe:#4cc58c; --th:#ff6b5e; --soft:#1d2945;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1626; --card:#172035; --ink:#e7ecf7; --muted:#9aa6c2; --line:#2a3653; --grid:#1f2a43;
+  --force:#7aa0ff; --disp:#f0b93a; --pos:#4cc58c; --neg:#ff6b5e; --zero:#8f9ab3;
+  --ke:#ff9d4d; --pe:#4cc58c; --th:#ff6b5e; --soft:#1d2945;
+  color-scheme: dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:16.5px;line-height:1.65}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+a{color:var(--force)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--force);outline-offset:2px;border-radius:6px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.top nav{max-width:1100px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+.top nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+main{max-width:1100px;margin:0 auto;padding:0 16px 80px}
+.hero{padding:44px 0 18px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin:0 0 10px;max-width:56ch}
+.formula-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-weight:600;font-size:15px}
+section{padding:34px 0 10px;border-top:1px solid var(--line);margin-top:26px}
+.sec-head{display:flex;gap:14px;align-items:baseline}
+.sec-num{font-weight:800;color:var(--force);font-size:15px;min-width:28px}
+h2{font-size:clamp(23px,3.4vw,31px);line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:18.5px;margin:22px 0 6px}
+.lead{color:var(--muted);max-width:68ch;margin:0 0 14px}
+.prose{max-width:70ch}
+.prose p{margin:8px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.lab{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.lab h4{margin:0 0 4px;font-size:16px}
+.lab .hint{color:var(--muted);font-size:14px;margin:0 0 10px}
+.lab svg{width:100%;height:auto;display:block;touch-action:none;user-select:none}
+.ctrl{display:grid;grid-template-columns:118px 1fr 70px;gap:10px;align-items:center;margin:6px 0;font-size:14.5px}
+.ctrl input[type=range]{width:100%;accent-color:var(--force)}
+.ctrl output{font-weight:700;text-align:right}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:7px 12px;cursor:pointer;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--force)}
+.btn.on{background:var(--force);color:#fff;border-color:var(--force)}
+.readout{background:var(--soft);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:15px}
+.readout b{font-weight:800}
+.big{font-size:22px;font-weight:800}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.zero{color:var(--zero)}
+.note{border-left:4px solid var(--force);background:var(--card);padding:10px 14px;border-radius:0 12px 12px 0;margin:12px 0}
+.trap{border-left-color:var(--neg)}
+.key{border-left-color:var(--pos)}
+.note p{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:13.5px}
+.tblwrap{overflow-x:auto}
+.vocab{display:inline-block;font-size:13px;font-weight:600;color:var(--muted);background:var(--soft);border-radius:6px;padding:0 6px;margin-left:4px}
+.bars{display:flex;gap:14px;align-items:flex-end;height:150px;padding:6px 4px 0;border-bottom:2px solid var(--line)}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar i{display:block;width:70%;border-radius:8px 8px 0 0;transition:height .08s linear}
+.barlab{display:flex;gap:14px;font-size:13px;color:var(--muted);text-align:center}
+.barlab span{flex:1}
+/* quiz */
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.dots{display:flex;gap:5px;flex-wrap:wrap}
+.dot{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);font-size:11.5px;display:grid;place-items:center;cursor:pointer;background:var(--paper);font-weight:700}
+.dot.cur{border-color:var(--force);border-width:2px}
+.dot.ok{background:var(--pos);color:#fff;border-color:var(--pos)}
+.dot.bad{background:var(--neg);color:#fff;border-color:var(--neg)}
+.qtext{font-weight:600;margin:14px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.opt:hover{border-color:var(--force)}
+.opt.right{border-color:var(--pos);background:color-mix(in srgb,var(--pos) 14%,var(--card))}
+.opt.wrong{border-color:var(--neg);background:color-mix(in srgb,var(--neg) 12%,var(--card))}
+.explain{margin-top:12px;display:none}
+.explain.show{display:block}
+.score{font-weight:700}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:30px 0}
+@media (max-width:800px){
+  .hero,.cols{grid-template-columns:1fr}
+  .ctrl{grid-template-columns:96px 1fr 60px}
+}
+
+:root{--story:#fff3bf;--storyline:#e0b100;--storyink:#3d3200}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--story:#3a3110;--storyline:#c99a00;--storyink:#fbefc4}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px 80px}
+.head{padding:26px 0 4px}
+.head h1{font-size:clamp(28px,4.6vw,44px);line-height:1.08;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+.head p{color:var(--muted);margin:0 0 8px;max-width:80ch}
+.secnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.secnav .btn.on{background:var(--force);color:#fff;border-color:var(--force)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:14px}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.dots{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.dot{min-width:30px;height:30px;border-radius:15px;border:1.5px solid var(--line);background:var(--paper);font-size:11.5px;font-weight:700;cursor:pointer;padding:0 6px}
+.dot.cur{border-color:var(--force);border-width:2.5px}
+.dot.ok{background:var(--pos);color:#fff;border-color:var(--pos)}
+.dot.bad{background:var(--neg);color:#fff;border-color:var(--neg)}
+.dot.half{background:color-mix(in oklab,var(--force) 18%,var(--card))}
+.gap{width:10px}
+.score{font-weight:800}
+.qhead{margin-top:14px;font-weight:800;color:var(--force);font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.qtag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--muted);background:var(--soft);border-radius:6px;padding:1px 8px;margin-left:6px;letter-spacing:0;text-transform:none}
+.g2{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:start;margin-top:8px}
+@media (max-width:920px){.g2{grid-template-columns:1fr}}
+.prob{font-size:18px;font-weight:600;margin:6px 0 10px;line-height:1.6}
+.similar{display:inline-block;background:var(--soft);border-radius:8px;padding:2px 10px;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;margin:8px 0}
+.fig svg{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+.fig .cap{font-size:13.5px;color:var(--muted);text-align:center;padding:2px 6px}
+.circ{margin:8px 0;background:var(--card);border-radius:12px;padding:4px 2px 8px;border:1px solid var(--line)}
+.circ svg{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+.ctitle{font-weight:800;font-size:14px;margin:4px 8px 0}
+.ckey{font-size:14px;line-height:1.55;padding:2px 10px}
+.part{border:1.5px dashed var(--line);border-radius:14px;padding:12px 14px;margin:12px 0}
+.part.done{border-style:solid}
+.pq{font-weight:600;font-size:16.5px;margin-bottom:4px}
+.pn{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--force);margin-right:6px}
+.opt{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:9px 13px;margin:7px 0;cursor:pointer;font-size:16.5px;transition:border-color .15s ease-out,background .15s ease-out}
+.opt:hover{border-color:var(--force)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.opt>span:last-child{min-width:0;overflow-x:auto}
+.opt.sel{border-color:var(--force);background:color-mix(in oklab,var(--force) 10%,var(--card))}
+.opt.sel .lt{background:var(--force);color:#fff;border-color:var(--force)}
+.opt.right{border-color:var(--pos);background:color-mix(in oklab,var(--pos) 14%,var(--card))}
+.opt.right .lt{background:var(--pos);color:#fff;border-color:var(--pos)}
+.opt.wrong{border-color:var(--neg);background:color-mix(in oklab,var(--neg) 14%,var(--card))}
+.opt.wrong .lt{background:var(--neg);color:#fff;border-color:var(--neg)}
+.opt.locked{cursor:default}
+.opt .katex{font-size:1.1em}
+.tip{font-size:13.5px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}
+.btn{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:7px 14px;font-weight:700;cursor:pointer;font-size:14.5px;transition:border-color .15s ease-out,transform .15s ease-out}
+.btn:hover{border-color:var(--force)}.btn:active{transform:scale(.97)}
+.btn.main{background:var(--force);color:#fff;border-color:var(--force)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.res{font-weight:800;font-size:16.5px;margin:8px 0 4px}
+.res.ok{color:var(--pos)}.res.bad{color:var(--neg)}
+.how{border-left:4px solid var(--pos);background:var(--soft);padding:8px 12px;border-radius:0 12px 12px 0;margin-top:6px}
+.how.hide{display:none}
+.st{margin:8px 0;display:flex;gap:10px;align-items:flex-start}
+.st .sn{flex:0 0 24px;height:24px;border-radius:50%;background:var(--pos);color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.st>div{min-width:0;overflow-x:auto}
+.st .mm{margin-top:2px;font-size:16.5px}
+.story{background:var(--story);border-left:5px solid var(--storyline);color:var(--storyink);border-radius:0 14px 14px 0;padding:12px 15px;margin:6px 0 14px;line-height:1.6}
+.story b.t{display:block;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+.box{border-radius:14px;padding:12px 14px;margin:0 0 14px}
+.watch{background:color-mix(in oklab,var(--pos) 9%,var(--card));border:1.5px solid color-mix(in oklab,var(--pos) 35%,var(--card))}
+.lab{background:color-mix(in oklab,var(--force) 6%,var(--card));border:1.5px solid color-mix(in oklab,var(--force) 30%,var(--card))}
+.lbl{font-size:12.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+.lbl.g{color:var(--pos)}.lbl.b{color:var(--force)}
+.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.wprob{font-weight:700;font-size:16.5px;margin:10px 0 6px}
+.wans{font-weight:800;color:var(--pos);margin-top:6px}
+.lab svg{width:100%;height:auto;display:block;touch-action:none;user-select:none;max-width:520px;margin:0 auto}
+.lab .ctrl{display:grid;grid-template-columns:96px 1fr 84px;gap:10px;align-items:center;margin:6px 0;font-size:14.5px}
+.lab .ctrl input[type=range]{width:100%;accent-color:var(--force)}
+.lab .ctrl output{font-weight:800;text-align:right}
+.readout{background:var(--card);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:15px;line-height:1.6}
+.sgn{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.sgn span{background:var(--card);border-radius:8px;padding:4px 8px;font-weight:700;text-align:center;font-size:15px}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.lab input[type=number]{width:80px;font-size:16px;padding:5px 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper)}
+.navrow{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.results{display:none}.results.show{display:block}
+.rtab{border-collapse:collapse;width:100%;font-size:15px}
+.rtab th,.rtab td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.foot{margin-top:28px;color:var(--muted);font-size:13.5px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.linkbtn{border:none;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:13.5px;padding:0}
+@media (prefers-reduced-motion: reduce){.btn,.opt{transition:none}}
+@media (max-width:600px){.card{padding:12px}.box{padding:10px}.part{padding:10px}.wrap{padding:0 10px 60px}.lab .ctrl{grid-template-columns:70px 1fr 70px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <h1>Final Review 2: Trig Functions, Graphs and Identities</h1>
+    <p>Every card is a question from your teacher's review packet, with the same numbers. Read the yellow story, play with the lab, press <b>Watch me</b> to see a similar problem solved one step at a time, then answer.</p>
+    <p><b>You get ONE choice per question.</b> Tap an answer, then press <b>Lock in my answer</b>. Your choices are saved on this device.</p>
+    <div class="secnav" id="secnav"></div>
+  </div>
+  <div class="card" id="card">
+    <div class="qtop"><div class="dots" id="dots"></div><span class="score" id="score"></span></div>
+    <div class="qhead" id="qhead"></div>
+    <div class="g2">
+      <div id="left"></div>
+      <div id="right"></div>
+    </div>
+    <div class="navrow"><button class="btn" id="prev">&larr; Previous</button><button class="btn" id="wrongOnly">Next one I got wrong</button><button class="btn" id="next">Next &rarr;</button></div>
+  </div>
+  <div class="card results" id="results"></div>
+  <div class="foot"><button class="btn" id="showRes">My results</button><button class="linkbtn" id="reset">Teacher: clear all saved answers</button></div>
+</div>
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+const $=id=>document.getElementById(id);
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS='http://www.w3.org/2000/svg';
+function S(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function T(p,x,y,txt,a){const e=S('text',Object.assign({x,y},a||{}),p);e.textContent=txt;return e;}
+function el(tag,cls,html,p){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(p)p.appendChild(e);return e;}
+function math(node){if(window.renderMathInElement)renderMathInElement(node,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}],throwOnError:false});}
+const Q=[{"id": "2A1", "sec": "AKS 2 Part A", "title": "AKS 2A #1", "short": "1", "tag": "Quadrants", "q": "In which quadrant does \\(\\theta\\) lie if the following statements are true: \\(\\tan\\theta>0\\) and \\(\\cos\\theta>0\\).", "parts": [{"q": "Which quadrant?", "o": ["Quadrant IV", "Quadrant I", "Quadrant II", "Quadrant III"], "a": 1, "how": [{"s": "tan is y divided by x. tan is positive when x and y have the SAME sign.", "m": "\\tan\\theta>0\\ \\Rightarrow\\ \\text{Quadrant I or III}"}, {"s": "cos is the x. x is positive on the RIGHT half.", "m": "\\cos\\theta>0\\ \\Rightarrow\\ \\text{Quadrant I or IV}"}, {"s": "Only one room is on both lists.", "m": "\\text{Quadrant I}"}]}], "story": "Think of the four quadrants as four rooms. Each room has a sign on the door that says which trig values are happy (positive). Room I: <b>All<\/b> are happy. Room II: only <b>Sin<\/b> (and its flip csc). Room III: only <b>Tan<\/b> (and cot). Room IV: only <b>Cos<\/b> (and sec). Say it as: <b>All Students Take Calculus<\/b>.", "watch": {"prob": "In which quadrant is \\(\\theta\\) if \\(\\sin\\theta>0\\) and \\(\\tan\\theta<0\\)?", "steps": [{"s": "sin is the y. y is positive on the TOP half.", "m": "\\sin\\theta>0\\ \\Rightarrow\\ \\text{I or II}"}, {"s": "tan is y over x. It is negative when x and y have DIFFERENT signs.", "m": "\\tan\\theta<0\\ \\Rightarrow\\ \\text{II or IV}"}, {"s": "The room on both lists is the answer.", "m": "\\text{Quadrant II}"}], "ans": "Quadrant II"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": false, "hi": []}, "fig": null, "similar": false}, {"id": "2A2", "sec": "AKS 2 Part A", "title": "AKS 2A #2", "short": "2", "tag": "Quadrants", "q": "In which quadrant does \\(\\theta\\) lie if the following statements are true: \\(\\sin\\theta<0\\) and \\(\\cot\\theta>0\\).", "parts": [{"q": "Which quadrant?", "o": ["Quadrant IV", "Quadrant III", "Quadrant I", "Quadrant II"], "a": 1, "how": [{"s": "sin is the y. y is negative on the BOTTOM half.", "m": "\\sin\\theta<0\\ \\Rightarrow\\ \\text{Quadrant III or IV}"}, {"s": "cot is x over y. It is positive when x and y have the SAME sign.", "m": "\\cot\\theta>0\\ \\Rightarrow\\ \\text{Quadrant I or III}"}, {"s": "Only one room is on both lists.", "m": "\\text{Quadrant III}"}]}], "story": "Think of the four quadrants as four rooms. Each room has a sign on the door that says which trig values are happy (positive). Room I: <b>All<\/b> are happy. Room II: only <b>Sin<\/b> (and its flip csc). Room III: only <b>Tan<\/b> (and cot). Room IV: only <b>Cos<\/b> (and sec). Say it as: <b>All Students Take Calculus<\/b>.", "watch": {"prob": "In which quadrant is \\(\\theta\\) if \\(\\cos\\theta>0\\) and \\(\\csc\\theta<0\\)?", "steps": [{"s": "cos is the x. x is positive on the RIGHT half.", "m": "\\cos\\theta>0\\ \\Rightarrow\\ \\text{I or IV}"}, {"s": "csc is the flip of sin, so it has the same sign as sin (the y). Negative y is the BOTTOM half.", "m": "\\csc\\theta<0\\ \\Rightarrow\\ \\text{III or IV}"}, {"s": "The room on both lists is the answer.", "m": "\\text{Quadrant IV}"}], "ans": "Quadrant IV"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": false, "hi": []}, "fig": null, "similar": false}, {"id": "2A3a", "sec": "AKS 2 Part A", "title": "AKS 2A #3a", "short": "3a", "tag": "Exact values", "q": "Find the exact value: \\(\\cot 240^\\circ\\)", "parts": [{"q": "What is \\(\\cot240^\\circ\\)?", "o": ["\\(-\\dfrac{\\sqrt3}{3}\\)", "\\(\\sqrt3\\)", "\\(-\\sqrt3\\)", "\\(\\dfrac{\\sqrt3}{3}\\)"], "a": 3, "how": [{"s": "Find 240° on the circle. It is in Quadrant III, at this point.", "m": "240^\\circ\\to\\left(-\\tfrac12,\\ -\\tfrac{\\sqrt3}{2}\\right)"}, {"s": "cot is x over y (cos over sin).", "m": "\\cot240^\\circ=\\dfrac{-\\frac12}{-\\frac{\\sqrt3}{2}}"}, {"s": "Negative over negative is positive. The halves cancel.", "m": "=\\dfrac{1}{\\sqrt3}"}, {"s": "Fix the root on the bottom: multiply top and bottom by the root.", "m": "\\dfrac{1}{\\sqrt3}\\cdot\\dfrac{\\sqrt3}{\\sqrt3}=\\dfrac{\\sqrt3}{3}"}]}], "story": "The unit circle is a Ferris wheel. Every special angle is a seat, and every seat has an address <b>(x, y)<\/b>: how far right and how far up. <b>cos is x<\/b>, <b>sin is y<\/b>. tan is y over x, cot is x over y, sec is 1 over x, csc is 1 over y. So: find the seat, read the address, then do the little fraction.", "watch": {"prob": "Find the exact value: \\(\\cot150^\\circ\\)", "steps": [{"s": "Find 150° on the circle. It is in Quadrant II.", "m": "150^\\circ\\to\\left(-\\tfrac{\\sqrt3}{2},\\ \\tfrac12\\right)"}, {"s": "cot is x over y.", "m": "\\cot150^\\circ=\\dfrac{-\\frac{\\sqrt3}{2}}{\\frac12}"}, {"s": "The halves cancel. Negative over positive is negative.", "m": "=-\\sqrt3"}], "ans": "\\(-\\sqrt3\\)"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": false, "hi": [240]}, "fig": null, "similar": false}, {"id": "2A3b", "sec": "AKS 2 Part A", "title": "AKS 2A #3b", "short": "3b", "tag": "Exact values", "q": "Find the exact value: \\(\\cos 330^\\circ\\)", "parts": [{"q": "What is \\(\\cos330^\\circ\\)?", "o": ["\\(-\\dfrac12\\)", "\\(\\dfrac{\\sqrt3}{2}\\)", "\\(-\\dfrac{\\sqrt3}{2}\\)", "\\(\\dfrac12\\)"], "a": 1, "how": [{"s": "Find 330° on the circle. It is in Quadrant IV, 30° below the positive x-axis.", "m": "330^\\circ\\to\\left(\\tfrac{\\sqrt3}{2},\\ -\\tfrac12\\right)"}, {"s": "cos is the FIRST number, the x.", "m": "\\cos330^\\circ=\\dfrac{\\sqrt3}{2}"}, {"s": "Check the sign: Quadrant IV is the Cos room, so cos is positive. Good.", "m": null}]}], "story": "The unit circle is a Ferris wheel. Every special angle is a seat, and every seat has an address <b>(x, y)<\/b>: how far right and how far up. <b>cos is x<\/b>, <b>sin is y<\/b>. tan is y over x, cot is x over y, sec is 1 over x, csc is 1 over y. So: find the seat, read the address, then do the little fraction.", "watch": {"prob": "Find the exact value: \\(\\cos210^\\circ\\)", "steps": [{"s": "Find 210° on the circle. It is in Quadrant III.", "m": "210^\\circ\\to\\left(-\\tfrac{\\sqrt3}{2},\\ -\\tfrac12\\right)"}, {"s": "cos is the first number, the x.", "m": "\\cos210^\\circ=-\\dfrac{\\sqrt3}{2}"}, {"s": "Check: Quadrant III is the Tan room, so cos is negative. Good.", "m": null}], "ans": "\\(-\\dfrac{\\sqrt3}{2}\\)"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": false, "hi": [330]}, "fig": null, "similar": false}, {"id": "2A3c", "sec": "AKS 2 Part A", "title": "AKS 2A #3c", "short": "3c", "tag": "Exact values", "q": "Find the exact value: \\(\\sin\\dfrac{5\\pi}{6}\\)", "parts": [{"q": "What is \\(\\sin\\frac{5\\pi}{6}\\)?", "o": ["\\(-\\dfrac{\\sqrt3}{2}\\)", "\\(\\dfrac12\\)", "\\(-\\dfrac12\\)", "\\(\\dfrac{\\sqrt3}{2}\\)"], "a": 1, "how": [{"s": "Change to degrees if it helps: π is 180°.", "m": "\\dfrac{5\\pi}{6}=\\dfrac{5\\cdot180^\\circ}{6}=150^\\circ"}, {"s": "Find 150° (5π/6) on the circle. It is in Quadrant II.", "m": "\\dfrac{5\\pi}{6}\\to\\left(-\\tfrac{\\sqrt3}{2},\\ \\tfrac12\\right)"}, {"s": "sin is the SECOND number, the y.", "m": "\\sin\\dfrac{5\\pi}{6}=\\dfrac12"}, {"s": "Check: Quadrant II is the Sin room, so sin is positive. Good.", "m": null}]}], "story": "The unit circle is a Ferris wheel. Every special angle is a seat, and every seat has an address <b>(x, y)<\/b>: how far right and how far up. <b>cos is x<\/b>, <b>sin is y<\/b>. tan is y over x, cot is x over y, sec is 1 over x, csc is 1 over y. So: find the seat, read the address, then do the little fraction.", "watch": {"prob": "Find the exact value: \\(\\sin\\dfrac{4\\pi}{3}\\)", "steps": [{"s": "Change to degrees: π is 180°.", "m": "\\dfrac{4\\pi}{3}=\\dfrac{4\\cdot180^\\circ}{3}=240^\\circ"}, {"s": "Find 240° on the circle. It is in Quadrant III.", "m": "\\dfrac{4\\pi}{3}\\to\\left(-\\tfrac12,\\ -\\tfrac{\\sqrt3}{2}\\right)"}, {"s": "sin is the second number, the y.", "m": "\\sin\\dfrac{4\\pi}{3}=-\\dfrac{\\sqrt3}{2}"}], "ans": "\\(-\\dfrac{\\sqrt3}{2}\\)"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": true, "hi": [150]}, "fig": null, "similar": false}, {"id": "2A3d", "sec": "AKS 2 Part A", "title": "AKS 2A #3d", "short": "3d", "tag": "Exact values", "q": "Find the exact value: \\(\\csc\\dfrac{\\pi}{6}\\)", "parts": [{"q": "What is \\(\\csc\\frac{\\pi}{6}\\)?", "o": ["\\(\\dfrac12\\)", "\\(\\dfrac{2\\sqrt3}{3}\\)", "\\(-2\\)", "\\(2\\)"], "a": 3, "how": [{"s": "π/6 is 30°. Find it on the circle (Quadrant I).", "m": "\\dfrac{\\pi}{6}\\to\\left(\\tfrac{\\sqrt3}{2},\\ \\tfrac12\\right)"}, {"s": "csc is the flip of sin. sin is the y, so csc is 1 over y.", "m": "\\csc\\dfrac{\\pi}{6}=\\dfrac{1}{\\sin\\frac{\\pi}{6}}=\\dfrac{1}{\\frac12}"}, {"s": "1 divided by one half is 2 (how many halves fit in 1? Two).", "m": "=2"}]}], "story": "The unit circle is a Ferris wheel. Every special angle is a seat, and every seat has an address <b>(x, y)<\/b>: how far right and how far up. <b>cos is x<\/b>, <b>sin is y<\/b>. tan is y over x, cot is x over y, sec is 1 over x, csc is 1 over y. So: find the seat, read the address, then do the little fraction.", "watch": {"prob": "Find the exact value: \\(\\csc\\dfrac{3\\pi}{4}\\)", "steps": [{"s": "3π/4 is 135°. Find it on the circle (Quadrant II).", "m": "\\dfrac{3\\pi}{4}\\to\\left(-\\tfrac{\\sqrt2}{2},\\ \\tfrac{\\sqrt2}{2}\\right)"}, {"s": "csc is 1 over the y.", "m": "\\csc\\dfrac{3\\pi}{4}=\\dfrac{1}{\\frac{\\sqrt2}{2}}=\\dfrac{2}{\\sqrt2}"}, {"s": "Fix the root on the bottom.", "m": "\\dfrac{2}{\\sqrt2}\\cdot\\dfrac{\\sqrt2}{\\sqrt2}=\\dfrac{2\\sqrt2}{2}=\\sqrt2"}], "ans": "\\(\\sqrt2\\)"}, "lab": {"type": "quad", "title": "sign finder"}, "circle": {"rad": true, "hi": [30]}, "fig": null, "similar": false}, {"id": "2A4", "sec": "AKS 2 Part A", "title": "AKS 2A #4", "short": "4", "tag": "Degrees and radians", "q": "Convert \\(415^\\circ\\) to radians.", "parts": [{"q": "\\(415^\\circ\\) in radians is:", "o": ["\\(\\dfrac{83\\pi}{18}\\)", "\\(\\dfrac{36\\pi}{83}\\)", "\\(\\dfrac{83}{36}\\)", "\\(\\dfrac{83\\pi}{36}\\)"], "a": 3, "how": [{"s": "Multiply by π over 180, because 180° is the same as π.", "m": "415^\\circ\\cdot\\dfrac{\\pi}{180^\\circ}=\\dfrac{415\\pi}{180}"}, {"s": "Simplify. 415 and 180 can both be divided by 5.", "m": "\\dfrac{415\\div5}{180\\div5}=\\dfrac{83}{36}"}, {"s": "Keep the π on top.", "m": "\\dfrac{83\\pi}{36}"}]}], "story": "Degrees and radians are two rulers for the same turn, like inches and centimeters. Half a turn is <b>180°<\/b> on one ruler and <b>π<\/b> on the other. So 180° and π are the same thing. To go to radians, multiply by π/180. To go to degrees, multiply by 180/π.", "watch": {"prob": "Convert \\(225^\\circ\\) to radians.", "steps": [{"s": "Multiply by π over 180.", "m": "225^\\circ\\cdot\\dfrac{\\pi}{180^\\circ}=\\dfrac{225\\pi}{180}"}, {"s": "Simplify. 225 and 180 can both be divided by 45.", "m": "\\dfrac{225\\div45}{180\\div45}=\\dfrac54"}, {"s": "Keep the π on top.", "m": "\\dfrac{5\\pi}{4}"}], "ans": "\\(\\dfrac{5\\pi}{4}\\)"}, "lab": {"type": "rot", "title": "spin the angle"}, "circle": null, "fig": null, "similar": false}, {"id": "2A5", "sec": "AKS 2 Part A", "title": "AKS 2A #5", "short": "5", "tag": "Degrees and radians", "q": "Convert \\(\\dfrac{13\\pi}{6}\\) to degrees.", "parts": [{"q": "\\(\\dfrac{13\\pi}{6}\\) in degrees is:", "o": ["\\(195^\\circ\\)", "\\(390^\\circ\\)", "\\(30^\\circ\\)", "\\(2340^\\circ\\)"], "a": 1, "how": [{"s": "Multiply by 180 over π. The π cancels.", "m": "\\dfrac{13\\pi}{6}\\cdot\\dfrac{180^\\circ}{\\pi}=\\dfrac{13\\cdot180^\\circ}{6}"}, {"s": "180 divided by 6 is 30 first. That keeps the numbers small.", "m": "13\\cdot30^\\circ=390^\\circ"}, {"s": "390° is more than one full turn (360°). That is fine. The question only asks to convert.", "m": null}]}], "story": "Degrees and radians are two rulers for the same turn, like inches and centimeters. Half a turn is <b>180°<\/b> on one ruler and <b>π<\/b> on the other. So 180° and π are the same thing. To go to radians, multiply by π/180. To go to degrees, multiply by 180/π.", "watch": {"prob": "Convert \\(\\dfrac{7\\pi}{4}\\) to degrees.", "steps": [{"s": "Multiply by 180 over π. The π cancels.", "m": "\\dfrac{7\\pi}{4}\\cdot\\dfrac{180^\\circ}{\\pi}=\\dfrac{7\\cdot180^\\circ}{4}"}, {"s": "180 divided by 4 is 45.", "m": "7\\cdot45^\\circ=315^\\circ"}], "ans": "\\(315^\\circ\\)"}, "lab": {"type": "rot", "title": "spin the angle", "den": 6}, "circle": null, "fig": null, "similar": false}, {"id": "2A6", "sec": "AKS 2 Part A", "title": "AKS 2A #6", "short": "6", "tag": "Coterminal angles", "q": "For the rotation \\(-44^\\circ\\), find the coterminal angle from \\(0^\\circ<\\theta<360^\\circ\\).", "parts": [{"q": "The coterminal angle is:", "o": ["\\(404^\\circ\\)", "\\(316^\\circ\\)", "\\(44^\\circ\\)", "\\(136^\\circ\\)"], "a": 1, "how": [{"s": "−44° means turn 44° clockwise. To land in 0° to 360°, add one full lap.", "m": "-44^\\circ+360^\\circ"}, {"s": "Do the math.", "m": "=316^\\circ"}, {"s": "Check: 316 is between 0 and 360. Done.", "m": null}]}], "story": "Coterminal angles are like walking around a round running track. Walk forward 316 steps of the track, or walk backward 44, and you can end at the SAME spot. Angles that end at the same spot are coterminal. One full lap is <b>360°<\/b> (or <b>2π<\/b>). Add or subtract full laps and you land in the same place.", "watch": {"prob": "For the rotation \\(-130^\\circ\\), find the coterminal angle from \\(0^\\circ<\\theta<360^\\circ\\).", "steps": [{"s": "Add one full lap, 360°.", "m": "-130^\\circ+360^\\circ=230^\\circ"}, {"s": "230 is between 0 and 360. Done.", "m": null}], "ans": "\\(230^\\circ\\)"}, "lab": {"type": "rot", "title": "spin the angle"}, "circle": {"rad": false, "hi": []}, "fig": null, "similar": false}, {"id": "2A7", "sec": "AKS 2 Part A", "title": "AKS 2A #7", "short": "7", "tag": "Coterminal angles", "q": "Find a positive and negative coterminal angle for \\(\\dfrac{13\\pi}{9}\\).", "parts": [{"q": "Which pair works?", "o": ["\\(\\dfrac{31\\pi}{9}\\) and \\(\\dfrac{5\\pi}{9}\\)", "\\(\\dfrac{13\\pi}{9}\\) and \\(-\\dfrac{13\\pi}{9}\\)", "\\(\\dfrac{31\\pi}{9}\\) and \\(-\\dfrac{5\\pi}{9}\\)", "\\(\\dfrac{22\\pi}{9}\\) and \\(\\dfrac{4\\pi}{9}\\)"], "a": 2, "how": [{"s": "One full lap is 2π. Write 2π with the same bottom, 9.", "m": "2\\pi=\\dfrac{18\\pi}{9}"}, {"s": "Positive one: add a lap.", "m": "\\dfrac{13\\pi}{9}+\\dfrac{18\\pi}{9}=\\dfrac{31\\pi}{9}"}, {"s": "Negative one: take away a lap.", "m": "\\dfrac{13\\pi}{9}-\\dfrac{18\\pi}{9}=-\\dfrac{5\\pi}{9}"}, {"s": "Other answers also work if you add or take away more laps, but these are the usual ones.", "m": null}]}], "story": "Coterminal angles are like walking around a round running track. Walk forward 316 steps of the track, or walk backward 44, and you can end at the SAME spot. Angles that end at the same spot are coterminal. One full lap is <b>360°<\/b> (or <b>2π<\/b>). Add or subtract full laps and you land in the same place.", "watch": {"prob": "Find a positive and negative coterminal angle for \\(\\dfrac{5\\pi}{7}\\).", "steps": [{"s": "One full lap is 2π. With bottom 7 it is 14π/7.", "m": "2\\pi=\\dfrac{14\\pi}{7}"}, {"s": "Positive: add a lap.", "m": "\\dfrac{5\\pi}{7}+\\dfrac{14\\pi}{7}=\\dfrac{19\\pi}{7}"}, {"s": "Negative: take away a lap.", "m": "\\dfrac{5\\pi}{7}-\\dfrac{14\\pi}{7}=-\\dfrac{9\\pi}{7}"}], "ans": "\\(\\dfrac{19\\pi}{7}\\) and \\(-\\dfrac{9\\pi}{7}\\)"}, "lab": {"type": "rot", "title": "spin the angle", "den": 9}, "circle": null, "fig": null, "similar": false}, {"id": "2A8a", "sec": "AKS 2 Part A", "title": "AKS 2A #8a", "short": "8a", "tag": "Reference angles", "q": "Sketch the angle and find its reference angle: \\(-195^\\circ\\)", "parts": [{"q": "Where does the angle end (its terminal side)?", "o": ["Quadrant II", "Quadrant I", "Quadrant III", "Quadrant IV"], "a": 0, "how": [{"s": "Negative means turn clockwise. Add a full lap to see where you land.", "m": "-195^\\circ+360^\\circ=165^\\circ"}, {"s": "165° is between 90° and 180°.", "m": "165^\\circ\\ \\to\\ \\text{Quadrant II}"}]}, {"q": "What is the reference angle?", "o": ["\\(75^\\circ\\)", "\\(195^\\circ\\)", "\\(15^\\circ\\)", "\\(165^\\circ\\)"], "a": 2, "how": [{"s": "You land at 165°. The nearest x-axis is the left side, 180°.", "m": "180^\\circ-165^\\circ=15^\\circ"}, {"s": "The reference angle is 15°.", "m": "15^\\circ"}]}], "story": "The reference angle is how far you are from the nearest x-axis (the flat floor line). Imagine you are a clock hand. Do not care which way you turned or how many laps. Just ask: how many degrees until I touch the floor line? It is always between 0° and 90°.", "watch": {"prob": "Sketch \\(-110^\\circ\\) and find the reference angle.", "steps": [{"s": "Add a full lap to see where you land.", "m": "-110^\\circ+360^\\circ=250^\\circ"}, {"s": "250° is between 180° and 270°, so Quadrant III.", "m": "250^\\circ\\to\\text{Quadrant III}"}, {"s": "The nearest x-axis is the left side, 180°.", "m": "250^\\circ-180^\\circ=70^\\circ"}], "ans": "\\(70^\\circ\\)"}, "lab": {"type": "rot", "title": "spin the angle"}, "circle": {"rad": false, "hi": []}, "fig": null, "similar": false}, {"id": "2A8b", "sec": "AKS 2 Part A", "title": "AKS 2A #8b", "short": "8b", "tag": "Reference angles", "q": "Sketch the angle and find its reference angle: \\(690^\\circ\\)", "parts": [{"q": "Where does the angle end (its terminal side)?", "o": ["Quadrant II", "Quadrant III", "Quadrant IV", "Quadrant I"], "a": 2, "how": [{"s": "690° is more than a full lap. Take away 360°.", "m": "690^\\circ-360^\\circ=330^\\circ"}, {"s": "330° is between 270° and 360°.", "m": "330^\\circ\\to\\text{Quadrant IV}"}]}, {"q": "What is the reference angle?", "o": ["\\(150^\\circ\\)", "\\(30^\\circ\\)", "\\(60^\\circ\\)", "\\(330^\\circ\\)"], "a": 1, "how": [{"s": "You land at 330°. The nearest x-axis is the right side, 360°.", "m": "360^\\circ-330^\\circ=30^\\circ"}, {"s": "The reference angle is 30°.", "m": "30^\\circ"}]}], "story": "The reference angle is how far you are from the nearest x-axis (the flat floor line). Imagine you are a clock hand. Do not care which way you turned or how many laps. Just ask: how many degrees until I touch the floor line? It is always between 0° and 90°.", "watch": {"prob": "Sketch \\(520^\\circ\\) and find the reference angle.", "steps": [{"s": "Take away a full lap.", "m": "520^\\circ-360^\\circ=160^\\circ"}, {"s": "160° is between 90° and 180°, so Quadrant II.", "m": "160^\\circ\\to\\text{Quadrant II}"}, {"s": "The nearest x-axis is the left side, 180°.", "m": "180^\\circ-160^\\circ=20^\\circ"}], "ans": "\\(20^\\circ\\)"}, "lab": {"type": "rot", "title": "spin the angle"}, "circle": {"rad": false, "hi": []}, "fig": null, "similar": false}, {"id": "2A8c", "sec": "AKS 2 Part A", "title": "AKS 2A #8c", "short": "8c", "tag": "Reference angles", "q": "Sketch the angle and find its reference angle: \\(\\dfrac{7\\pi}{5}\\)", "parts": [{"q": "Where does the angle end (its terminal side)?", "o": ["Quadrant III", "Quadrant I", "Quadrant II", "Quadrant IV"], "a": 0, "how": [{"s": "π is half a lap, which is 5π/5. 7π/5 is a bit more than π.", "m": "\\pi=\\dfrac{5\\pi}{5}<\\dfrac{7\\pi}{5}<\\dfrac{3\\pi}{2}"}, {"s": "In degrees: 7 times 36° is 252°. That is between 180° and 270°.", "m": "\\dfrac{7\\pi}{5}=252^\\circ\\to\\text{Quadrant III}"}]}, {"q": "What is the reference angle?", "o": ["\\(\\dfrac{3\\pi}{5}\\)", "\\(\\dfrac{\\pi}{10}\\)", "\\(\\dfrac{7\\pi}{5}\\)", "\\(\\dfrac{2\\pi}{5}\\)"], "a": 3, "how": [{"s": "The nearest x-axis is the left side, π.", "m": "\\dfrac{7\\pi}{5}-\\pi=\\dfrac{7\\pi}{5}-\\dfrac{5\\pi}{5}"}, {"s": "Subtract the tops.", "m": "=\\dfrac{2\\pi}{5}\\ \\ (72^\\circ)"}]}], "story": "The reference angle is how far you are from the nearest x-axis (the flat floor line). Imagine you are a clock hand. Do not care which way you turned or how many laps. Just ask: how many degrees until I touch the floor line? It is always between 0° and 90°.", "watch": {"prob": "Sketch \\(\\dfrac{8\\pi}{7}\\) and find the reference angle.", "steps": [{"s": "π is 7π/7. 8π/7 is just past π, so it is in Quadrant III.", "m": "\\pi=\\dfrac{7\\pi}{7}<\\dfrac{8\\pi}{7}"}, {"s": "The nearest x-axis is the left side, π.", "m": "\\dfrac{8\\pi}{7}-\\dfrac{7\\pi}{7}=\\dfrac{\\pi}{7}"}], "ans": "\\(\\dfrac{\\pi}{7}\\)"}, "lab": {"type": "rot", "title": "spin the angle", "den": 5}, "circle": {"rad": true, "hi": []}, "fig": null, "similar": false}, {"id": "2A8d", "sec": "AKS 2 Part A", "title": "AKS 2A #8d", "short": "8d", "tag": "Reference angles", "q": "Sketch the angle and find its reference angle: \\(-\\dfrac{17\\pi}{9}\\)", "parts": [{"q": "Where does the angle end (its terminal side)?", "o": ["Quadrant I", "Quadrant II", "Quadrant III", "Quadrant IV"], "a": 0, "how": [{"s": "Negative means clockwise. Add a full lap, 2π = 18π/9.", "m": "-\\dfrac{17\\pi}{9}+\\dfrac{18\\pi}{9}=\\dfrac{\\pi}{9}"}, {"s": "π/9 is 20°, a small angle between 0° and 90°.", "m": "\\dfrac{\\pi}{9}=20^\\circ\\to\\text{Quadrant I}"}]}, {"q": "What is the reference angle?", "o": ["\\(\\dfrac{8\\pi}{9}\\)", "\\(\\dfrac{17\\pi}{9}\\)", "\\(\\dfrac{10\\pi}{9}\\)", "\\(\\dfrac{\\pi}{9}\\)"], "a": 3, "how": [{"s": "You land at π/9, already right next to the positive x-axis.", "m": "\\dfrac{\\pi}{9}-0=\\dfrac{\\pi}{9}"}, {"s": "In Quadrant I the reference angle is the angle itself.", "m": "\\dfrac{\\pi}{9}"}]}], "story": "The reference angle is how far you are from the nearest x-axis (the flat floor line). Imagine you are a clock hand. Do not care which way you turned or how many laps. Just ask: how many degrees until I touch the floor line? It is always between 0° and 90°.", "watch": {"prob": "Sketch \\(-\\dfrac{16\\pi}{9}\\) and find the reference angle.", "steps": [{"s": "Add a full lap, 18π/9.", "m": "-\\dfrac{16\\pi}{9}+\\dfrac{18\\pi}{9}=\\dfrac{2\\pi}{9}"}, {"s": "2π/9 is 40°, in Quadrant I.", "m": "\\dfrac{2\\pi}{9}=40^\\circ"}, {"s": "In Quadrant I the reference angle is the angle itself.", "m": "\\dfrac{2\\pi}{9}"}], "ans": "\\(\\dfrac{2\\pi}{9}\\)"}, "lab": {"type": "rot", "title": "spin the angle", "den": 9}, "circle": {"rad": true, "hi": []}, "fig": null, "similar": false}, {"id": "2A9a", "sec": "AKS 2 Part A", "title": "AKS 2A #9a", "short": "9a", "tag": "Indicated angle", "q": "Find the indicated angle (left picture in your packet).", "parts": [{"q": "The indicated angle is:", "o": ["\\(\\dfrac{17\\pi}{6}\\)", "\\(-\\dfrac{5\\pi}{6}\\)", "\\(\\dfrac{7\\pi}{6}\\)", "\\(-\\dfrac{17\\pi}{6}\\)"], "a": 3, "how": [{"s": "Look at the arrow. The spiral goes clockwise (down first, like a clock), so the angle is negative.", "m": null}, {"s": "The spiral makes one full lap first.", "m": "-2\\pi"}, {"s": "Then it goes from the positive x-axis clockwise to the line that is π/6 below the negative x-axis. That piece is π minus π/6.", "m": "-\\left(\\pi-\\dfrac{\\pi}{6}\\right)=-\\dfrac{5\\pi}{6}"}, {"s": "Add the pieces. 2π is 12π/6.", "m": "-\\dfrac{12\\pi}{6}-\\dfrac{5\\pi}{6}=-\\dfrac{17\\pi}{6}"}]}], "story": "The spiral is a footprint trail. Follow it from the positive x-axis to the arrow. Count every full lap (360° or 2π), then add the last piece. Turning like a clock hand (clockwise) makes the angle negative.", "watch": {"prob": "Find the indicated angle.", "steps": [{"s": "The arrow goes counterclockwise (up first), so the angle is positive.", "m": null}, {"s": "The spiral makes one full lap.", "m": "2\\pi"}, {"s": "Then it stops π/3 before the negative x-axis, in Quadrant II. That piece is π minus π/3.", "m": "\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}"}, {"s": "Add the pieces. 2π is 6π/3.", "m": "\\dfrac{6\\pi}{3}+\\dfrac{2\\pi}{3}=\\dfrac{8\\pi}{3}"}], "ans": "\\(\\dfrac{8\\pi}{3}\\)", "fig": {"type": "spiral", "total": 480, "label": [120, 180, "π/3", 105]}}, "lab": {"type": "rot", "title": "spin the angle", "den": 6}, "circle": {"rad": true, "hi": []}, "fig": {"type": "spiral", "total": -510, "label": [180, 210, "π/6", 118], "cap": "Redrawn from your packet: one full clockwise lap, then to the line π/6 below the negative x-axis."}, "similar": false}, {"id": "2A9b", "sec": "AKS 2 Part A", "title": "AKS 2A #9b", "short": "9b", "tag": "Indicated angle", "q": "Find the indicated angle (right picture in your packet).", "parts": [{"q": "The indicated angle is:", "o": ["\\(800^\\circ\\)", "\\(530^\\circ\\)", "\\(-890^\\circ\\)", "\\(890^\\circ\\)"], "a": 3, "how": [{"s": "The arrow goes counterclockwise (up first), so the angle is positive.", "m": null}, {"s": "Count the full laps: the spiral goes all the way around 2 times.", "m": "2\\cdot360^\\circ=720^\\circ"}, {"s": "Then it goes from the positive x-axis up to the positive y-axis, and 80° more past it.", "m": "90^\\circ+80^\\circ=170^\\circ"}, {"s": "Add the pieces.", "m": "720^\\circ+170^\\circ=890^\\circ"}]}], "story": "The spiral is a footprint trail. Follow it from the positive x-axis to the arrow. Count every full lap (360° or 2π), then add the last piece. Turning like a clock hand (clockwise) makes the angle negative.", "watch": {"prob": "Find the indicated angle.", "steps": [{"s": "The arrow goes counterclockwise, so the angle is positive.", "m": null}, {"s": "The spiral makes one full lap.", "m": "360^\\circ"}, {"s": "Then it goes up to the positive y-axis and 30° more.", "m": "90^\\circ+30^\\circ=120^\\circ"}, {"s": "Add the pieces.", "m": "360^\\circ+120^\\circ=480^\\circ"}], "ans": "\\(480^\\circ\\)", "fig": {"type": "spiral", "total": 480, "label": [90, 120, "30°", 100]}}, "lab": {"type": "rot", "title": "spin the angle"}, "circle": {"rad": false, "hi": []}, "fig": {"type": "spiral", "total": 890, "label": [90, 170, "80°", 118], "cap": "Redrawn from your packet: two full counterclockwise laps, then 80° past the positive y-axis."}, "similar": false}, {"id": "2A10", "sec": "AKS 2 Part A", "title": "AKS 2A #10", "short": "10", "tag": "Point on the terminal side", "q": "If \\(\\theta\\) is an angle in standard position and its terminal side passes through the point \\((-9,-1)\\), find the exact value of \\(\\sin\\theta\\) in simplest radical form.", "parts": [{"q": "\\(\\sin\\theta\\) = ?", "o": ["\\(-\\dfrac{\\sqrt{82}}{9}\\)", "\\(-\\dfrac{\\sqrt{82}}{82}\\)", "\\(\\dfrac{\\sqrt{82}}{82}\\)", "\\(-\\dfrac{9\\sqrt{82}}{82}\\)"], "a": 1, "how": [{"s": "x is −9 and y is −1. Find r with Pythagoras.", "m": "r=\\sqrt{(-9)^2+(-1)^2}=\\sqrt{81+1}=\\sqrt{82}"}, {"s": "sin is y over r.", "m": "\\sin\\theta=\\dfrac{-1}{\\sqrt{82}}"}, {"s": "No roots on the bottom: multiply top and bottom by √82.", "m": "\\dfrac{-1}{\\sqrt{82}}\\cdot\\dfrac{\\sqrt{82}}{\\sqrt{82}}=-\\dfrac{\\sqrt{82}}{82}"}]}], "story": "The point is a kite and the origin is your hand. <b>r<\/b> is the string: always positive, found with Pythagoras, \\(r=\\sqrt{x^2+y^2}\\). Then: <b>sin = y/r<\/b> (how high the kite is compared with the string), <b>cos = x/r<\/b>, <b>tan = y/x<\/b>. The flips: csc = r/y, sec = r/x, cot = x/y.", "watch": {"prob": "The terminal side passes through \\((-2,-3)\\). Find \\(\\sin\\theta\\) in simplest radical form.", "steps": [{"s": "Find r.", "m": "r=\\sqrt{(-2)^2+(-3)^2}=\\sqrt{4+9}=\\sqrt{13}"}, {"s": "sin is y over r.", "m": "\\sin\\theta=\\dfrac{-3}{\\sqrt{13}}"}, {"s": "Fix the root on the bottom.", "m": "\\dfrac{-3}{\\sqrt{13}}\\cdot\\dfrac{\\sqrt{13}}{\\sqrt{13}}=-\\dfrac{3\\sqrt{13}}{13}"}], "ans": "\\(-\\dfrac{3\\sqrt{13}}{13}\\)"}, "lab": {"type": "pt", "title": "kite string", "n": 10}, "circle": null, "fig": null, "similar": false}, {"id": "2A11", "sec": "AKS 2 Part A", "title": "AKS 2A #11", "short": "11", "tag": "Point on the terminal side", "q": "If \\(\\theta\\) is an angle in standard position and its terminal side passes through the point \\((-4,3)\\), find the exact value of \\(\\sec\\theta\\) in simplest radical form.", "parts": [{"q": "\\(\\sec\\theta\\) = ?", "o": ["\\(-\\dfrac54\\)", "\\(\\dfrac54\\)", "\\(-\\dfrac45\\)", "\\(\\dfrac53\\)"], "a": 0, "how": [{"s": "x is −4 and y is 3. Find r.", "m": "r=\\sqrt{(-4)^2+3^2}=\\sqrt{16+9}=\\sqrt{25}=5"}, {"s": "sec is the flip of cos. cos is x over r, so sec is r over x.", "m": "\\sec\\theta=\\dfrac{r}{x}=\\dfrac{5}{-4}"}, {"s": "Move the minus to the front.", "m": "-\\dfrac54"}]}], "story": "The point is a kite and the origin is your hand. <b>r<\/b> is the string: always positive, found with Pythagoras, \\(r=\\sqrt{x^2+y^2}\\). Then: <b>sin = y/r<\/b> (how high the kite is compared with the string), <b>cos = x/r<\/b>, <b>tan = y/x<\/b>. The flips: csc = r/y, sec = r/x, cot = x/y.", "watch": {"prob": "The terminal side passes through \\((-5,12)\\). Find \\(\\sec\\theta\\).", "steps": [{"s": "Find r.", "m": "r=\\sqrt{25+144}=\\sqrt{169}=13"}, {"s": "sec is r over x.", "m": "\\sec\\theta=\\dfrac{13}{-5}=-\\dfrac{13}{5}"}], "ans": "\\(-\\dfrac{13}{5}\\)"}, "lab": {"type": "pt", "title": "kite string", "n": 10}, "circle": null, "fig": null, "similar": false}, {"id": "2A12", "sec": "AKS 2 Part A", "title": "AKS 2A #12", "short": "12", "tag": "All six trig functions", "q": "Given \\(\\cos\\theta=-\\dfrac{12}{13}\\), where \\(\\csc\\theta>0\\), find the following: \\(\\sin\\theta,\\ \\cos\\theta,\\ \\tan\\theta,\\ \\csc\\theta,\\ \\sec\\theta,\\ \\cot\\theta\\). (cos is given: \\(-\\frac{12}{13}\\).)", "parts": [{"q": "Which quadrant is \\(\\theta\\) in?", "o": ["Quadrant III", "Quadrant IV", "Quadrant II", "Quadrant I"], "a": 2, "how": [{"s": "cos is negative: left half (II or III).", "m": "\\cos\\theta<0"}, {"s": "csc is positive, so sin is positive: top half (I or II).", "m": "\\csc\\theta>0"}, {"s": "Both: Quadrant II.", "m": null}]}, {"q": "\\(\\sin\\theta\\) = ?", "o": ["\\(\\dfrac{5}{13}\\)", "\\(-\\dfrac{5}{13}\\)", "\\(\\dfrac{12}{13}\\)", "\\(\\dfrac{13}{5}\\)"], "a": 0, "how": [{"s": "cos is negative, so x is negative. csc > 0 means sin > 0, so y is positive. Left and top: Quadrant II.", "m": "x=-12,\\ r=13"}, {"s": "Find y with Pythagoras.", "m": "y=\\sqrt{13^2-12^2}=\\sqrt{169-144}=\\sqrt{25}=5"}, {"s": "sin is y over r.", "m": "\\sin\\theta=\\dfrac{5}{13}"}]}, {"q": "\\(\\tan\\theta\\) = ?", "o": ["\\(\\dfrac{5}{12}\\)", "\\(-\\dfrac{12}{5}\\)", "\\(\\dfrac{12}{5}\\)", "\\(-\\dfrac{5}{12}\\)"], "a": 3, "how": [{"s": "cos is negative, so x is negative. csc > 0 means sin > 0, so y is positive. Left and top: Quadrant II.", "m": "x=-12,\\ r=13"}, {"s": "Find y with Pythagoras.", "m": "y=\\sqrt{13^2-12^2}=\\sqrt{169-144}=\\sqrt{25}=5"}, {"s": "tan is y over x.", "m": "\\tan\\theta=\\dfrac{5}{-12}=-\\dfrac{5}{12}"}]}, {"q": "\\(\\csc\\theta\\) = ?", "o": ["\\(\\dfrac{5}{13}\\)", "\\(\\dfrac{13}{12}\\)", "\\(\\dfrac{13}{5}\\)", "\\(-\\dfrac{13}{5}\\)"], "a": 2, "how": [{"s": "cos is negative, so x is negative. csc > 0 means sin > 0, so y is positive. Left and top: Quadrant II.", "m": "x=-12,\\ r=13"}, {"s": "Find y with Pythagoras.", "m": "y=\\sqrt{13^2-12^2}=\\sqrt{169-144}=\\sqrt{25}=5"}, {"s": "csc is the flip of sin: r over y.", "m": "\\csc\\theta=\\dfrac{13}{5}"}]}, {"q": "\\(\\sec\\theta\\) = ?", "o": ["\\(-\\dfrac{13}{12}\\)", "\\(\\dfrac{13}{12}\\)", "\\(-\\dfrac{12}{13}\\)", "\\(\\dfrac{13}{5}\\)"], "a": 0, "how": [{"s": "cos is negative, so x is negative. csc > 0 means sin > 0, so y is positive. Left and top: Quadrant II.", "m": "x=-12,\\ r=13"}, {"s": "Find y with Pythagoras.", "m": "y=\\sqrt{13^2-12^2}=\\sqrt{169-144}=\\sqrt{25}=5"}, {"s": "sec is the flip of cos: r over x.", "m": "\\sec\\theta=\\dfrac{13}{-12}=-\\dfrac{13}{12}"}]}, {"q": "\\(\\cot\\theta\\) = ?", "o": ["\\(-\\dfrac{5}{12}\\)", "\\(\\dfrac{5}{12}\\)", "\\(-\\dfrac{12}{5}\\)", "\\(\\dfrac{12}{5}\\)"], "a": 2, "how": [{"s": "cos is negative, so x is negative. csc > 0 means sin > 0, so y is positive. Left and top: Quadrant II.", "m": "x=-12,\\ r=13"}, {"s": "Find y with Pythagoras.", "m": "y=\\sqrt{13^2-12^2}=\\sqrt{169-144}=\\sqrt{25}=5"}, {"s": "cot is the flip of tan: x over y.", "m": "\\cot\\theta=\\dfrac{-12}{5}=-\\dfrac{12}{5}"}]}], "story": "You are given one clue and one hint about the room (quadrant). Step 1: use the hint to find the room, so you know which of x and y are negative. Step 2: draw the right triangle and use Pythagoras for the missing side. Step 3: read all six like a recipe: sin = y/r, cos = x/r, tan = y/x, and their flips.", "watch": {"prob": "Given \\(\\cos\\theta=\\dfrac{8}{17}\\) where \\(\\sin\\theta<0\\), find all six.", "steps": [{"s": "cos positive (right) and sin negative (bottom): Quadrant IV. So x = 8, y is negative, r = 17.", "m": "x=8,\\ r=17"}, {"s": "Pythagoras for y, then make it negative.", "m": "y=-\\sqrt{289-64}=-\\sqrt{225}=-15"}, {"s": "sin, cos, tan.", "m": "\\sin\\theta=-\\tfrac{15}{17},\\ \\cos\\theta=\\tfrac{8}{17},\\ \\tan\\theta=-\\tfrac{15}{8}"}, {"s": "Flip each one for csc, sec, cot.", "m": "\\csc\\theta=-\\tfrac{17}{15},\\ \\sec\\theta=\\tfrac{17}{8},\\ \\cot\\theta=-\\tfrac{8}{15}"}], "ans": "\\(\\sin=-\\tfrac{15}{17},\\ \\tan=-\\tfrac{15}{8},\\ \\csc=-\\tfrac{17}{15},\\ \\sec=\\tfrac{17}{8},\\ \\cot=-\\tfrac{8}{15}\\)"}, "lab": {"type": "pt", "title": "kite string", "n": 13}, "circle": null, "fig": null, "similar": false}, {"id": "2A13", "sec": "AKS 2 Part A", "title": "AKS 2A #13", "short": "13", "tag": "All six trig functions", "q": "Given \\(\\tan\\theta=\\dfrac{8}{5}\\), where \\(\\sin\\theta<0\\), find the following: \\(\\sin\\theta,\\ \\cos\\theta,\\ \\tan\\theta,\\ \\csc\\theta,\\ \\sec\\theta,\\ \\cot\\theta\\). (tan is given: \\(\\frac85\\).)", "parts": [{"q": "Which quadrant is \\(\\theta\\) in?", "o": ["Quadrant III", "Quadrant I", "Quadrant II", "Quadrant IV"], "a": 0, "how": [{"s": "tan is positive: Quadrant I or III (the Tan room or the All room).", "m": "\\tan\\theta>0"}, {"s": "sin is negative: bottom half, III or IV.", "m": "\\sin\\theta<0"}, {"s": "Both: Quadrant III.", "m": null}]}, {"q": "\\(\\sin\\theta\\) = ?", "o": ["\\(-\\dfrac{8}{5}\\)", "\\(-\\dfrac{8\\sqrt{89}}{89}\\)", "\\(\\dfrac{8\\sqrt{89}}{89}\\)", "\\(-\\dfrac{5\\sqrt{89}}{89}\\)"], "a": 1, "how": [{"s": "tan > 0 means x and y have the same sign. sin < 0 means y is negative. So both are negative: Quadrant III.", "m": "x=-5,\\ y=-8"}, {"s": "Find r with Pythagoras.", "m": "r=\\sqrt{(-5)^2+(-8)^2}=\\sqrt{25+64}=\\sqrt{89}"}, {"s": "sin is y over r.", "m": "\\sin\\theta=\\dfrac{-8}{\\sqrt{89}}"}, {"s": "Fix the root on the bottom.", "m": "\\dfrac{-8}{\\sqrt{89}}\\cdot\\dfrac{\\sqrt{89}}{\\sqrt{89}}=-\\dfrac{8\\sqrt{89}}{89}"}]}, {"q": "\\(\\cos\\theta\\) = ?", "o": ["\\(-\\dfrac{5\\sqrt{89}}{89}\\)", "\\(\\dfrac{5\\sqrt{89}}{89}\\)", "\\(-\\dfrac{8\\sqrt{89}}{89}\\)", "\\(-\\dfrac{5}{8}\\)"], "a": 0, "how": [{"s": "tan > 0 means x and y have the same sign. sin < 0 means y is negative. So both are negative: Quadrant III.", "m": "x=-5,\\ y=-8"}, {"s": "Find r with Pythagoras.", "m": "r=\\sqrt{(-5)^2+(-8)^2}=\\sqrt{25+64}=\\sqrt{89}"}, {"s": "cos is x over r.", "m": "\\cos\\theta=\\dfrac{-5}{\\sqrt{89}}"}, {"s": "Fix the root on the bottom.", "m": "=-\\dfrac{5\\sqrt{89}}{89}"}]}, {"q": "\\(\\csc\\theta\\) = ?", "o": ["\\(\\dfrac{\\sqrt{89}}{8}\\)", "\\(-\\dfrac{\\sqrt{89}}{5}\\)", "\\(-\\dfrac{8\\sqrt{89}}{89}\\)", "\\(-\\dfrac{\\sqrt{89}}{8}\\)"], "a": 3, "how": [{"s": "tan > 0 means x and y have the same sign. sin < 0 means y is negative. So both are negative: Quadrant III.", "m": "x=-5,\\ y=-8"}, {"s": "Find r with Pythagoras.", "m": "r=\\sqrt{(-5)^2+(-8)^2}=\\sqrt{25+64}=\\sqrt{89}"}, {"s": "csc is the flip of sin: r over y.", "m": "\\csc\\theta=\\dfrac{\\sqrt{89}}{-8}=-\\dfrac{\\sqrt{89}}{8}"}]}, {"q": "\\(\\sec\\theta\\) = ?", "o": ["\\(\\dfrac{\\sqrt{89}}{5}\\)", "\\(-\\dfrac{\\sqrt{89}}{8}\\)", "\\(-\\dfrac{5\\sqrt{89}}{89}\\)", "\\(-\\dfrac{\\sqrt{89}}{5}\\)"], "a": 3, "how": [{"s": "tan > 0 means x and y have the same sign. sin < 0 means y is negative. So both are negative: Quadrant III.", "m": "x=-5,\\ y=-8"}, {"s": "Find r with Pythagoras.", "m": "r=\\sqrt{(-5)^2+(-8)^2}=\\sqrt{25+64}=\\sqrt{89}"}, {"s": "sec is the flip of cos: r over x.", "m": "\\sec\\theta=\\dfrac{\\sqrt{89}}{-5}=-\\dfrac{\\sqrt{89}}{5}"}]}, {"q": "\\(\\cot\\theta\\) = ?", "o": ["\\(-\\dfrac58\\)", "\\(\\dfrac85\\)", "\\(-\\dfrac85\\)", "\\(\\dfrac58\\)"], "a": 3, "how": [{"s": "tan > 0 means x and y have the same sign. sin < 0 means y is negative. So both are negative: Quadrant III.", "m": "x=-5,\\ y=-8"}, {"s": "Find r with Pythagoras.", "m": "r=\\sqrt{(-5)^2+(-8)^2}=\\sqrt{25+64}=\\sqrt{89}"}, {"s": "cot is the flip of tan.", "m": "\\cot\\theta=\\dfrac{1}{\\frac85}=\\dfrac58"}, {"s": "Check: x over y is negative over negative, positive.", "m": "\\dfrac{-5}{-8}=\\dfrac58"}]}], "story": "You are given one clue and one hint about the room (quadrant). Step 1: use the hint to find the room, so you know which of x and y are negative. Step 2: draw the right triangle and use Pythagoras for the missing side. Step 3: read all six like a recipe: sin = y/r, cos = x/r, tan = y/x, and their flips.", "watch": {"prob": "Given \\(\\tan\\theta=-\\dfrac{2}{3}\\) where \\(\\cos\\theta>0\\), find all six.", "steps": [{"s": "tan negative: II or IV. cos positive: I or IV. So Quadrant IV: x positive, y negative.", "m": "x=3,\\ y=-2"}, {"s": "Find r.", "m": "r=\\sqrt{9+4}=\\sqrt{13}"}, {"s": "sin and cos, with the root fixed.", "m": "\\sin\\theta=-\\tfrac{2\\sqrt{13}}{13},\\ \\cos\\theta=\\tfrac{3\\sqrt{13}}{13}"}, {"s": "The flips.", "m": "\\csc\\theta=-\\tfrac{\\sqrt{13}}{2},\\ \\sec\\theta=\\tfrac{\\sqrt{13}}{3},\\ \\cot\\theta=-\\tfrac32"}], "ans": "\\(\\sin=-\\tfrac{2\\sqrt{13}}{13},\\ \\cos=\\tfrac{3\\sqrt{13}}{13},\\ \\csc=-\\tfrac{\\sqrt{13}}{2},\\ \\sec=\\tfrac{\\sqrt{13}}{3},\\ \\cot=-\\tfrac32\\)"}, "lab": {"type": "pt", "title": "kite string", "n": 10}, "circle": null, "fig": null, "similar": false}];
+const L='ABCD';
+const R=d=>d*Math.PI/180;
+const RADL={0:'0',30:'π/6',45:'π/4',60:'π/3',90:'π/2',120:'2π/3',135:'3π/4',150:'5π/6',180:'π',210:'7π/6',225:'5π/4',240:'4π/3',270:'3π/2',300:'5π/3',315:'7π/4',330:'11π/6'};
+const CO={0:['1','0'],30:['√3/2','1/2'],45:['√2/2','√2/2'],60:['1/2','√3/2'],90:['0','1'],120:['−1/2','√3/2'],135:['−√2/2','√2/2'],150:['−√3/2','1/2'],180:['−1','0'],210:['−√3/2','−1/2'],225:['−√2/2','−√2/2'],240:['−1/2','−√3/2'],270:['0','−1'],300:['1/2','−√3/2'],315:['√2/2','−√2/2'],330:['√3/2','−1/2']};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b];}return a;};
+function pif(k,den){if(k===0)return '0';const g=gcd(k,den);let n=k/g,d=den/g;const s=n<0?'−':'';n=Math.abs(n);return s+(n===1?'':n)+'π'+(d===1?'':'/'+d);}
+function halo(){return {stroke:css('--card'),'stroke-width':4,'paint-order':'stroke','stroke-linejoin':'round'};}
+const mm=v=>(v<0?'−':'')+Math.abs(v);
+function onResize(fn){let t;const h=()=>{clearTimeout(t);t=setTimeout(fn,120);};window.addEventListener('resize',h);return ()=>window.removeEventListener('resize',h);}
+let cleanups=[];
+
+/* ---------- FULL UNIT CIRCLE ---------- */
+function ucircle(box,C,after){
+  const wrap=el('div','circ','',box);
+  const draw=()=>{
+    wrap.innerHTML='';
+    el('div','ctitle','The full unit circle. Every point is (cos, sin).',wrap);
+    const w=wrap.clientWidth||360,nar=w<500;
+    const W=nar?396:540,H=nar?380:450,r=nar?114:152,cx=W/2,cy=H/2+(nar?4:6);
+    const fs=nar?13.5:15,fc=nar?13:14.5,fr=nar?13:14;
+    const P=(d,k=1)=>[cx+k*r*Math.cos(R(d)),cy-k*r*Math.sin(R(d))];
+    const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'unit circle with all 16 special angles, their (cos, sin) points and quadrant signs'},wrap);
+    const ink=css('--ink'),mut=css('--muted'),H0=halo();
+    S('line',{x1:cx-r-14,y1:cy,x2:cx+r+14,y2:cy,stroke:mut,'stroke-width':1.3},s);S('line',{x1:cx,y1:cy-r-14,x2:cx,y2:cy+r+14,stroke:mut,'stroke-width':1.3},s);
+    S('circle',{cx,cy,r,fill:'none',stroke:ink,'stroke-width':2},s);
+    const qc=[['I  All +',W-8,22,'end'],['II  Sin +',8,22,'start'],['III  Tan +',8,H-10,'start'],['IV  Cos +',W-8,H-10,'end']];
+    const qc2=[['(+, +)',W-8,40,'end'],['(−, +)',8,40,'start'],['(−, −)',8,H-28,'start'],['(+, −)',W-8,H-28,'end']];
+    qc.forEach(([t,x,y,a])=>T(s,x,y,t,{'font-size':fs,'font-weight':800,fill:css('--disp'),'text-anchor':a}));
+    qc2.forEach(([t,x,y,a])=>T(s,x,y,t,{'font-size':fs-1,'font-weight':700,fill:mut,'text-anchor':a}));
+    const mark={};(C.hi||[]).forEach(d=>mark[d]=css('--force'));if(after)(C.after||[]).forEach(d=>mark[d]=css('--pos'));
+    Object.keys(mark).forEach(ds=>{const d=+ds;const [x,y]=P(d);S('line',{x1:cx,y1:cy,x2:x,y2:y,stroke:mark[d],'stroke-width':3},s);});
+    Object.keys(CO).forEach(ds=>{const d=+ds;const [x,y]=P(d);const c=mark[d];
+      if(c){S('circle',{cx:x,cy:y,r:10,fill:'none',stroke:c,'stroke-width':3},s);S('circle',{cx:x,cy:y,r:4.5,fill:c},s);}else S('circle',{cx:x,cy:y,r:3.6,fill:mut},s);
+      const thirty=d%90!==0&&d%45!==0;const onAx=d%90===0;
+      const kd=C.rad?0.84:0.8;const [ix,iy]=P(d,kd);
+      T(s,ix,iy+5,d+'°',Object.assign({'font-size':c?fs+1:fs,'font-weight':800,fill:c||css('--force'),'text-anchor':'middle'},H0));
+      if(C.rad){const [rx,ry]=P(d,0.69);const left=Math.cos(R(d))<-0.01;const rot=left?180-d:-d;T(s,rx,ry,RADL[d],Object.assign({'font-size':c?fr+1:fr,'font-weight':800,fill:c||css('--ke'),'text-anchor':left?'start':'end','dominant-baseline':'central',transform:`rotate(${rot} ${rx} ${ry})`},H0));}
+      const cs=Math.cos(R(d));const [ox,oy]=P(d,1.07);
+      T(s,ox,oy+(Math.sin(R(d))>0.9?-2:Math.sin(R(d))<-0.9?14:5),'('+CO[d][0]+', '+CO[d][1]+')',Object.assign({'font-size':c?fc+1:fc,'font-weight':c?800:600,fill:c||ink,'text-anchor':cs>.2?'start':cs<-.2?'end':'middle'},H0));});
+    const rows=[];
+    if(C.rad)rows.push('<span style="color:var(--force)"><b>Blue</b> = degrees.</span> <span style="color:var(--ke)"><b>Orange</b> = radians.</span>');
+    if(C.hi&&C.hi.length)rows.push('<span style="color:var(--force)"><b>Circled:</b> '+C.hi.map(d=>d+'°'+(C.rad?' = '+RADL[d]:'')+' at ('+CO[d][0]+', '+CO[d][1]+')').join(', ')+'</span>');
+    if(after&&C.after&&C.after.length)rows.push('<span style="color:var(--pos)"><b>Answers (green):</b> '+C.after.map(d=>d+'°').join(', ')+'</span>');
+    rows.push('<span class="tip">Quadrant signs: All Students Take Calculus. I: all positive. II: sin. III: tan. IV: cos.</span>');
+    el('div','ckey',rows.join('<br>'),wrap);
+  };
+  draw();cleanups.push(onResize(draw));
+}
+
+/* ---------- FIGURES ---------- */
+function spiralFig(s,cx,cy,total,R0,R1,col){
+  const n=Math.max(40,Math.ceil(Math.abs(total)/3));let d='';
+  for(let i=0;i<=n;i++){const t=total*i/n,rr=R0+(R1-R0)*i/n;const x=cx+rr*Math.cos(R(t)),y=cy-rr*Math.sin(R(t));d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}
+  S('path',{d,fill:'none',stroke:col,'stroke-width':2.4},s);
+  const t1=total,t0=total-Math.sign(total)*6;const ex=cx+R1*Math.cos(R(t1)),ey=cy-R1*Math.sin(R(t1)),bx=cx+R1*Math.cos(R(t0)),by=cy-R1*Math.sin(R(t0));
+  const ang=Math.atan2(ey-by,ex-bx);const ah=11;
+  S('polygon',{points:`${ex},${ey} ${ex-ah*Math.cos(ang-0.45)},${ey-ah*Math.sin(ang-0.45)} ${ex-ah*Math.cos(ang+0.45)},${ey-ah*Math.sin(ang+0.45)}`,fill:col},s);
+}
+function arcLabel(s,cx,cy,a1,a2,rr,txt,col,fs){
+  const n=30;let d='';for(let i=0;i<=n;i++){const t=a1+(a2-a1)*i/n;d+=(i?'L':'M')+(cx+rr*Math.cos(R(t))).toFixed(1)+' '+(cy-rr*Math.sin(R(t))).toFixed(1);}
+  S('path',{d,fill:'none',stroke:col,'stroke-width':1.8},s);const m=(a1+a2)/2;T(s,cx+(rr+20)*Math.cos(R(m)),cy-(rr+20)*Math.sin(R(m))+6,txt,Object.assign({'font-size':fs||17,'font-weight':800,fill:col,'text-anchor':'middle'},halo()));
+}
+function axes(s,cx,cy,L1){const mut=css('--muted');S('line',{x1:cx-L1,y1:cy,x2:cx+L1,y2:cy,stroke:mut,'stroke-width':1.5},s);S('line',{x1:cx,y1:cy-L1,x2:cx,y2:cy+L1,stroke:mut,'stroke-width':1.5},s);T(s,cx+L1-4,cy+18,'x',{'font-size':15,fill:mut,'font-style':'italic'});T(s,cx+8,cy-L1+12,'y',{'font-size':15,fill:mut,'font-style':'italic'});}
+function figSpiral(box,F){
+  const W=360,H=300,cx=180,cy=150;const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'angle drawn as a spiral'},box);
+  axes(s,cx,cy,140);const ink=css('--ink');
+  const [tx,ty]=[cx+130*Math.cos(R(F.total)),cy-130*Math.sin(R(F.total))];S('line',{x1:cx,y1:cy,x2:tx,y2:ty,stroke:ink,'stroke-width':2.6},s);S('circle',{cx:tx,cy:ty,r:4,fill:ink},s);
+  spiralFig(s,cx,cy,F.total,22,22+Math.abs(F.total)/360*28+14,css('--force'));
+  if(F.label)arcLabel(s,cx,cy,F.label[0],F.label[1],F.label[3]||100,F.label[2],css('--neg'));
+}
+function plotWave(s,o){ // o:{x0,x1,y0,y1,W,H,pad,f,ticks:[[x,label]],yt:[[y,label]],col}
+  const {W,H}=o,pl=o.pl||44,pr=12,pt=14,pb=34;const X=x=>pl+(x-o.x0)/(o.x1-o.x0)*(W-pl-pr),Y=y=>pt+(o.y1-y)/(o.y1-o.y0)*(H-pt-pb);
+  const mut=css('--muted'),grid=css('--grid');
+  (o.ticks||[]).forEach(([x,l])=>{S('line',{x1:X(x),y1:pt,x2:X(x),y2:H-pb,stroke:grid,'stroke-width':1},s);T(s,X(x),H-pb+18,l,{'font-size':o.tf||14,'font-weight':700,fill:mut,'text-anchor':'middle'});});
+  (o.yt||[]).forEach(([y,l])=>{S('line',{x1:pl,y1:Y(y),x2:W-pr,y2:Y(y),stroke:grid,'stroke-width':1},s);T(s,pl-6,Y(y)+5,l,{'font-size':o.tf||14,'font-weight':700,fill:mut,'text-anchor':'end'});});
+  if(o.y0<=0&&o.y1>=0)S('line',{x1:pl,y1:Y(0),x2:W-pr,y2:Y(0),stroke:mut,'stroke-width':1.6},s);
+  if(o.x0<=0&&o.x1>=0)S('line',{x1:X(0),y1:pt,x2:X(0),y2:H-pb,stroke:mut,'stroke-width':1.6},s);
+  return {X,Y,pl,pr,pt,pb};
+}
+function curve(s,f,o,P,col,wid){const n=400;let d='',pen=false;for(let i=0;i<=n;i++){const x=o.x0+(o.x1-o.x0)*i/n;const y=f(x);if(!isFinite(y)||y>o.y1+0.5||y<o.y0-0.5){pen=false;continue;}d+=(pen?'L':'M')+P.X(x).toFixed(1)+' '+P.Y(y).toFixed(1);pen=true;}S('path',{d,fill:'none',stroke:col,'stroke-width':wid||2.8,'stroke-linejoin':'round'},s);}
+const PI=Math.PI;
+function figWave(box,F){
+  const W=520,H=230;const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'graph of a wave'},box);
+  const o={W,H,x0:F.x0,x1:F.x1,y0:F.y0,y1:F.y1,ticks:F.ticks.map(([k,d])=>[k*PI/d,pif(k,d)]),yt:F.yt.map(v=>[v,mm(v)])};const P=plotWave(s,o);
+  const f=x=>F.A*(F.fn==='sin'?Math.sin:Math.cos)(F.B*(x-F.C*PI))+F.D;curve(s,f,o,P,css('--force'));
+}
+function figMatch(box){
+  const fns={A:x=>Math.tan(x),B:x=>1/Math.tan(x),C:x=>1/Math.cos(x),D:x=>1/Math.sin(x)};
+  const g=el('div','','',box);g.style.cssText='display:grid;grid-template-columns:1fr 1fr;gap:6px';
+  Object.keys(fns).forEach(k=>{const c=el('div','','',g);const W=260,H=220;const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'graph '+k},c);
+    const o={W,H,x0:-2*PI,x1:2*PI,y0:-4,y1:4,pl:26,tf:12,ticks:[[-2*PI,'−2π'],[-PI,'−π'],[PI,'π'],[2*PI,'2π']],yt:[[-4,'−4'],[-2,'−2'],[2,'2'],[4,'4']]};const P=plotWave(s,o);
+    const f=fns[k];const n=800;let d='',pen=false,prev=null;for(let i=0;i<=n;i++){const x=o.x0+(o.x1-o.x0)*i/n;const y=f(x);if(!isFinite(y)||Math.abs(y)>4.6||(prev!=null&&Math.abs(y-prev)>3)){pen=false;prev=isFinite(y)?y:null;continue;}d+=(pen?'L':'M')+P.X(x).toFixed(1)+' '+P.Y(y).toFixed(1);pen=true;prev=y;}
+    S('path',{d,fill:'none',stroke:css('--force'),'stroke-width':2.4},s);
+    T(s,W-10,26,k,{'font-size':24,'font-weight':800,fill:css('--neg'),'text-anchor':'end'});});
+}
+function figTwo(box){
+  const W=520,H=200;const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'two waves P and Q'},box);
+  const o={W,H,x0:0,x1:2*PI,y0:-1.4,y1:1.4,ticks:[[0,'0'],[PI/2,'π/2'],[PI,'π'],[3*PI/2,'3π/2'],[2*PI,'2π']],yt:[[-1,'−1'],[1,'1']]};const P=plotWave(s,o);
+  curve(s,Math.sin,o,P,css('--force'));curve(s,Math.cos,o,P,css('--ke'));
+  T(s,P.X(PI/2),P.Y(1)-4,'P',{'font-size':18,'font-weight':800,fill:css('--force'),'text-anchor':'middle'});T(s,P.X(0)+14,P.Y(1)+18,'Q',{'font-size':18,'font-weight':800,fill:css('--ke')});
+}
+function figure(box,F){if(!F)return;const f=el('div','fig','',box);
+  if(F.type==='spiral')figSpiral(f,F);else if(F.type==='wave')figWave(f,F);else if(F.type==='match')figMatch(f);else if(F.type==='two')figTwo(f);
+  if(F.cap)el('div','cap',F.cap,f);}
+
+/* ---------- LABS ---------- */
+function ctrl(box,label,min,max,step,val,fmt,on){const row=el('div','ctrl','',box);el('label','',label,row);const r=el('input','','',row);Object.assign(r,{type:'range',min,max,step,value:val});r.setAttribute('aria-label',label);const o=el('output','','',row);const up=()=>{o.textContent=fmt(+r.value);on(+r.value);};r.addEventListener('input',up);return {r,up};}
+function svgPt(s,e){const p=s.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(s.getScreenCTM().inverse());}
+const LABS={};
+LABS.rot=(box,L)=>{ // angle rotation lab
+  el('div','sub','Drag the slider. The blue spiral shows the whole trip. The black arrow is where you end.',box);
+  const s=S('svg',{viewBox:'0 0 360 300',role:'img','aria-label':'angle rotation lab'},box);const ro=el('div','readout','',box);
+  const den=L.den||0;
+  const draw=v=>{s.innerHTML='';const deg=den?v*180/den:v;axes(s,180,150,140);const ink=css('--ink');
+    const tx=180+125*Math.cos(R(deg)),ty=150-125*Math.sin(R(deg));S('line',{x1:180,y1:150,x2:tx,y2:ty,stroke:ink,'stroke-width':3},s);
+    if(deg!==0)spiralFig(s,180,150,deg,20,20+Math.abs(deg)/360*26+10,css('--force'));
+    const turns=Math.floor(Math.abs(deg)/360);
+    ro.innerHTML=`Angle: <b>${den?pif(v,den):v+'°'}</b><br>Full turns finished: <b>${turns}</b><br>Direction: <b>${deg>0?'counterclockwise (positive)':deg<0?'clockwise (negative)':'no turn yet'}</b>`;};
+  const c=den?ctrl(box,'Angle',-6*den,6*den,1,0,v=>pif(v,den),draw):ctrl(box,'Angle',-1080,1080,1,0,v=>v+'°',draw);c.up();
+};
+LABS.quad=(box)=>{
+  el('div','sub','Drag the red dot around the circle. Watch which signs are + and which are −.',box);
+  const s=S('svg',{viewBox:'0 0 300 260',role:'img','aria-label':'quadrant sign lab'},box);const sg=el('div','sgn','',box);const ro=el('div','readout','',box);
+  let a=35;const cx=150,cy=130,r=95;
+  const draw=()=>{s.innerHTML='';const mut=css('--muted');
+    const q=Math.floor(((a%360)+360)%360/90);const qx=[1,-1,-1,1][q],qy=[1,1,-1,-1][q];
+    S('rect',{x:qx>0?cx:cx-r-20,y:qy>0?cy-r-20:cy,width:r+20,height:r+20,fill:css('--force'),'fill-opacity':.08},s);
+    axes(s,cx,cy,120);S('circle',{cx,cy,r,fill:'none',stroke:css('--ink'),'stroke-width':2},s);
+    ['I','II','III','IV'].forEach((t,i)=>T(s,cx+[1,-1,-1,1][i]*r*.95,cy-[1,1,-1,-1][i]*r*.95+5,t,{'font-size':16,'font-weight':800,fill:mut,'text-anchor':'middle'}));
+    const x=Math.cos(R(a)),y=Math.sin(R(a));const px=cx+r*x,py=cy-r*y;
+    S('line',{x1:cx,y1:cy,x2:px,y2:py,stroke:css('--ink'),'stroke-width':2.4},s);S('line',{x1:px,y1:cy,x2:px,y2:py,stroke:css('--ke'),'stroke-width':2.4,'stroke-dasharray':'5 4'},s);
+    const dot=S('circle',{cx:px,cy:py,r:11,fill:css('--neg'),style:'cursor:grab'},s);
+    const sgn=v=>Math.abs(v)<1e-9?'<span>0</span>':v>0?'<b class="pos">+</b>':'<b class="neg">−</b>';
+    const t=Math.abs(x)<1e-9?NaN:y/x;
+    sg.innerHTML=[['sin (y)',y],['cos (x)',x],['tan (y/x)',t],['csc',y],['sec',x],['cot',t]].map(([n,v])=>`<span>${n}: ${isNaN(v)?'none':sgn(v)}</span>`).join('');
+    ro.innerHTML=`Point: x = <b>${x.toFixed(2)}</b>, y = <b>${y.toFixed(2)}</b>. csc has the same sign as sin, sec as cos, cot as tan.`;};
+  let drag=false;s.addEventListener('pointerdown',e=>{drag=true;s.setPointerCapture(e.pointerId);mv(e);});s.addEventListener('pointermove',e=>{if(drag)mv(e);});s.addEventListener('pointerup',()=>drag=false);
+  function mv(e){const p=svgPt(s,e);a=Math.round(Math.atan2(cy-p.y,p.x-cx)*180/Math.PI);if(a===0||a===90||a===180||a===-90)a+=1;draw();}
+  draw();
+};
+function rootTxt(n){let k=1,m=n;for(let i=Math.floor(Math.sqrt(n));i>1;i--){if(n%(i*i)===0){k=i;m=n/(i*i);break;}}if(m===1)return String(k);return (k>1?k:'')+'√'+m;}
+LABS.pt=(box,Lb)=>{
+  const N=Lb.n||10;
+  el('div','sub','Drag the red point to any spot. The lab draws the right triangle and finds r, the string from the origin.',box);
+  const W=320,H=320,c=160,u=140/N;const s=S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'point and right triangle lab'},box);const ro=el('div','readout','',box);
+  let X=3,Y=4;
+  const draw=()=>{s.innerHTML='';const g=css('--grid'),mut=css('--muted');
+    for(let i=-N;i<=N;i++){S('line',{x1:c+i*u,y1:c-N*u,x2:c+i*u,y2:c+N*u,stroke:g,'stroke-width':1},s);S('line',{x1:c-N*u,y1:c+i*u,x2:c+N*u,y2:c+i*u,stroke:g,'stroke-width':1},s);}
+    axes(s,c,c,N*u+6);T(s,c+N*u-2,c+30,String(N),{'font-size':13,fill:mut,'text-anchor':'end'});T(s,c-N*u+2,c+30,'−'+N,{'font-size':13,fill:mut});
+    const px=c+X*u,py=c-Y*u,col=css('--force');
+    S('polygon',{points:`${c},${c} ${px},${c} ${px},${py}`,fill:col,'fill-opacity':.15,stroke:col,'stroke-width':2.4},s);
+    S('line',{x1:c,y1:c,x2:px,y2:py,stroke:css('--neg'),'stroke-width':3},s);
+    T(s,(c+px)/2,c+(Y>=0?18:-8),'x = '+mm(X),Object.assign({'font-size':14,'font-weight':800,fill:col,'text-anchor':'middle'},halo()));
+    T(s,px+(X>=0?8:-8),(c+py)/2+5,'y = '+mm(Y),Object.assign({'font-size':14,'font-weight':800,fill:col,'text-anchor':X>=0?'start':'end'},halo()));
+    S('circle',{cx:px,cy:py,r:10,fill:css('--neg'),style:'cursor:grab'},s);
+    ro.innerHTML=`Point (<b>${mm(X)}</b>, <b>${mm(Y)}</b>)<br>r = √(x² + y²) = √(${X*X} + ${Y*Y}) = <b>${rootTxt(X*X+Y*Y)}</b><br><span class="tip">r is always positive. The signs live in x and y.</span>`;};
+  let drag=false;s.addEventListener('pointerdown',e=>{drag=true;s.setPointerCapture(e.pointerId);mv(e);});s.addEventListener('pointermove',e=>{if(drag)mv(e);});s.addEventListener('pointerup',()=>drag=false);
+  function mv(e){const p=svgPt(s,e);let nx=Math.round((p.x-c)/u),ny=Math.round((c-p.y)/u);nx=Math.max(-N,Math.min(N,nx));ny=Math.max(-N,Math.min(N,ny));if(nx===0&&ny===0)return;X=nx;Y=ny;draw();}
+  draw();
+};
+/*MORELABS*/
+function lab(box,Lb){if(!Lb||!LABS[Lb.type])return;const b=el('div','box lab','',box);el('div','lbl b','Lab: '+(Lb.title||'try it'),b);LABS[Lb.type](b,Lb);}
+
+/* ---------- WATCH ME ---------- */
+function stepHTML(t,i){return `<div class="st"><span class="sn">${i+1}</span><div><div>${t.s}</div>${t.m?'<div class="mm">\\('+t.m+'\\)</div>':''}</div></div>`;}
+function watch(box,W){const b=el('div','box watch','',box);el('div','lbl g','Watch me',b);el('div','sub','A different problem of the same type, one step per click.',b);
+  const bb=el('div','btns','',b);const start=el('button','btn main','Watch me',bb);
+  const body=el('div','','',b);body.style.display='none';
+  el('div','wprob',W.prob,body);if(W.fig)figure(body,W.fig);
+  const sw=el('div','','',body);const an=el('div','wans','Answer: '+W.ans,body);
+  const b2=el('div','btns','',body);const nx=el('button','btn main','Next step',b2),so=el('button','btn','Start over',b2);const cnt=el('span','tip','',b2);
+  let n=0;const up=()=>{sw.innerHTML=W.steps.slice(0,n).map(stepHTML).join('');math(sw);an.style.display=n>=W.steps.length?'':'none';nx.disabled=n>=W.steps.length;cnt.textContent='Step '+n+' of '+W.steps.length;};
+  start.onclick=()=>{body.style.display='';start.style.display='none';n=1;up();math(body);};
+  nx.onclick=()=>{if(n<W.steps.length){n++;up();}};so.onclick=()=>{n=1;up();};
+}
+
+/* ---------- STATE ---------- */
+const KEY='amy-final-review-2';let st={cur:0,ans:{}};
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&typeof x.cur==='number'&&x.ans)st=x;}catch(e){}
+if(!(st.cur>=0&&st.cur<Q.length))st.cur=0;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}};
+const picks={};
+function cardState(q){const a=st.ans[q.id]||{};const n=q.parts.length;const done=Object.keys(a).length;const right=q.parts.filter((p,i)=>a[i]===p.a).length;return {done,n,right,full:done===n,allRight:done===n&&right===n};}
+const secs=[...new Set(Q.map(q=>q.sec))];
+function navSecs(){const sn=$('secnav');sn.innerHTML='';secs.forEach(sc=>{const b=el('button','btn'+(Q[st.cur].sec===sc?' on':''),sc,sn);b.onclick=()=>{st.cur=Q.findIndex(q=>q.sec===sc);save();render(true);};});}
+function parts(box,q){const a=st.ans[q.id]||{};
+  q.parts.forEach((p,i)=>{const v=a[i];const done=v!=null;const pb=el('div','part'+(done?' done':''),'',box);
+    el('div','pq',(q.parts.length>1?`<span class="pn">Part ${i+1} of ${q.parts.length}</span>`:'')+p.q,pb);
+    const pk=picks[q.id+'/'+i];
+    p.o.forEach((t,j)=>{const cls=done?(j===p.a?' right':j===v?' wrong':'')+' locked':(pk===j?' sel':'');const b=el('button','opt'+cls,`<span class="lt">${L[j]}</span><span>${t}</span>`,pb);b.setAttribute('aria-pressed',(pk===j||v===j)?'true':'false');b.onclick=()=>{if((st.ans[q.id]||{})[i]!=null)return;picks[q.id+'/'+i]=j;render(false);};});
+    if(!done){const bb=el('div','btns','',pb);const lk=el('button','btn main lock','Lock in my answer',bb);lk.disabled=pk==null;el('span','tip',pk==null?'Pick one answer first. After you lock it, it cannot be changed.':'You picked '+L[pk]+'. Lock it when you are sure.',bb);
+      lk.onclick=()=>{if(pk==null)return;st.ans[q.id]=st.ans[q.id]||{};st.ans[q.id][i]=pk;st.t=st.t||{};st.t[q.id+'/'+i]=Date.now();save();render(false);};}
+    else{const ok=v===p.a;el('div','res '+(ok?'ok':'bad'),ok?'Right! You picked '+L[v]+'.':'Not quite. You picked '+L[v]+'. The answer is '+L[p.a]+'.',pb);
+      const bb=el('div','btns','',pb);const hb=el('button','btn','How?',bb);const hw=el('div','how','<div class="tip">How to solve YOUR question:</div>'+p.how.map(stepHTML).join(''),pb);
+      hb.textContent='Hide the steps';hb.onclick=()=>{hw.classList.toggle('hide');hb.textContent=hw.classList.contains('hide')?'How?':'Hide the steps';};}
+  });}
+let lastId=null;
+function render(full){const q=Q[st.cur];
+  const d=$('dots');d.innerHTML='';Q.forEach((qq,j)=>{if(j>0&&qq.sec!==Q[j-1].sec)el('span','gap','',d);const cs=cardState(qq);const b=el('button','dot'+(j===st.cur?' cur':'')+(cs.full?(cs.allRight?' ok':' bad'):cs.done?' half':''),qq.short,d);b.title=qq.title;b.setAttribute('aria-label',qq.title);b.onclick=()=>{st.cur=j;save();render(true);};});
+  let tp=0,tr=0,tt=0;Q.forEach(qq=>{const cs=cardState(qq);tp+=cs.done;tr+=cs.right;tt+=cs.n;});$('score').textContent=`${tr} right out of ${tp} answered (${tt} answers in all)`;
+  navSecs();
+  $('qhead').innerHTML=q.title+`<span class="qtag">${q.tag}</span>`;
+  const cs=cardState(q);
+  if(full||lastId!==q.id){lastId=q.id;cleanups.forEach(f=>f());cleanups=[];
+    const Lf=$('left'),Rt=$('right');Lf.innerHTML='';Rt.innerHTML='';
+    if(q.similar)el('div','similar','Similar to your packet (the photo was hard to read)',Lf);
+    el('div','prob',q.q,Lf);figure(Lf,q.fig);
+    const cb=el('div','','',Lf);cb.id='cbox';if(q.circle)ucircle(cb,q.circle,cs.full);
+    const pb=el('div','','',Lf);pb.id='pbox';
+    const sb=el('div','story','<b class="t">Think of it like this</b>'+q.story,Rt);
+    watch(Rt,q.watch);lab(Rt,q.lab);
+    math(Lf);math(Rt);}
+  else if(q.circle&&q.circle.after&&cs.full&&!$('cbox').dataset.after){cleanups.forEach(f=>f());cleanups=[];$('cbox').innerHTML='';ucircle($('cbox'),q.circle,true);$('cbox').dataset.after='1';}
+  const pb=$('pbox');pb.innerHTML='';parts(pb,q);math(pb);
+  if($('results').classList.contains('show'))results();}
+function results(){const Rr=$('results');Rr.innerHTML='';el('h2','','My results',Rr).style.cssText='margin:0 0 10px;font-size:22px';
+  const t=el('table','rtab','<tr><th>Card</th><th>Answered</th><th>Right</th></tr>',Rr);
+  Q.forEach((q,j)=>{const cs=cardState(q);const tr=el('tr','',`<td>${q.title}</td><td>${cs.done} of ${cs.n}</td><td style="font-weight:800;color:var(${!cs.done?'--muted':cs.right===cs.done?'--pos':'--neg'})">${cs.done?cs.right:''}</td>`,t);tr.style.cursor='pointer';tr.onclick=()=>{st.cur=j;save();render(true);window.scrollTo({top:0});};});}
+const go=k=>{st.cur=(st.cur+k+Q.length)%Q.length;save();render(true);window.scrollTo({top:$('card').getBoundingClientRect().top+scrollY-10});};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('wrongOnly').onclick=()=>{for(let k=1;k<=Q.length;k++){const j=(st.cur+k)%Q.length;const q=Q[j],a=st.ans[q.id]||{};if(q.parts.some((p,i)=>a[i]!=null&&a[i]!==p.a)){st.cur=j;save();render(true);return;}}alert('No wrong answers right now.');};
+$('showRes').onclick=()=>{const Rr=$('results');Rr.classList.toggle('show');$('showRes').textContent=Rr.classList.contains('show')?'Hide my results':'My results';if(Rr.classList.contains('show')){results();Rr.scrollIntoView({behavior:'smooth'});}};
+$('reset').onclick=()=>{const t=prompt('This clears every saved answer on this device. Type RESET to continue.');if(t==='RESET'){st={cur:0,ans:{}};save();render(true);}};
+render(true);
+});
+</script>
+</body>
+</html>
